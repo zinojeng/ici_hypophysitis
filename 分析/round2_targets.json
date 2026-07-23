@@ -1,0 +1,86 @@
+{
+  "10.1126/scitranslmed.3008002": {
+    "label": "Iwama2014_CTLA4_mechanism",
+    "pmid": "",
+    "pmcid": "",
+    "status": "error"
+  },
+  "10.1016/j.ajpath.2016.08.020": {
+    "label": "Caturegli2016_autopsy",
+    "pmid": 27750046,
+    "pmcid": "PMC5225294",
+    "status": ""
+  },
+  "10.1210/jc.2014-2306": {
+    "label": "Faje2014_ipi_cohort",
+    "pmid": "",
+    "pmcid": "",
+    "status": "error"
+  },
+  "10.1530/EJE-19-0238": {
+    "label": "Faje2019_PD1_distinct",
+    "pmid": "",
+    "pmcid": "",
+    "status": "error"
+  },
+  "10.1002/cncr.31629": {
+    "label": "Faje2018_highdose_survival",
+    "pmid": "",
+    "pmcid": "",
+    "status": "error"
+  },
+  "10.1158/1078-0432.CCR-14-2353": {
+    "label": "Min2015_steroid_nobenefit",
+    "pmid": 25538262,
+    "pmcid": "PMC4334697",
+    "status": ""
+  },
+  "10.1080/07853890.2025.2453829": {
+    "label": "TheilerSchwetz2025_CORTICI_RCT",
+    "pmid": 39862267,
+    "pmcid": "PMC11770865",
+    "status": ""
+  },
+  "10.1136/jitc-2021-002493": {
+    "label": "Kobayashi2021_antibody_HLA",
+    "pmid": 34011534,
+    "pmcid": "PMC8137231",
+    "status": ""
+  },
+  "10.1007/s00262-021-02955-y": {
+    "label": "Kanie2021_paraneoplastic",
+    "pmid": 33977343,
+    "pmcid": "PMC8571153",
+    "status": ""
+  },
+  "10.1530/EC-24-0223": {
+    "label": "Patel2024_corticotroph",
+    "pmid": 39348229,
+    "pmcid": "PMC11562682",
+    "status": ""
+  },
+  "10.1136/jitc-2023-008634": {
+    "label": "Bando2024_ACTH_fluctuation",
+    "pmid": 38418395,
+    "pmcid": "PMC10910626",
+    "status": ""
+  },
+  "10.1530/EJE-22-0689": {
+    "label": "Husebye2022_ESE_guideline",
+    "pmid": 36149449,
+    "pmcid": "PMC9641795",
+    "status": ""
+  },
+  "10.1016/j.autrev.2019.102454": {
+    "label": "Percik2020_isolatedACTH",
+    "pmid": "",
+    "pmcid": "",
+    "status": "error"
+  },
+  "10.1210/jendso/bvad012": {
+    "label": "Quandt2023_HLA_spectrum",
+    "pmid": 36860908,
+    "pmcid": "PMC9969737",
+    "status": ""
+  }
+}

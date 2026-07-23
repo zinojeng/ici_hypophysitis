@@ -1,0 +1,9 @@
+# Icon files (macOS)
+Icon?
+Icon
+
+.DS_Store
+*.txt.tmp
+__pycache__/
+
+.claude/

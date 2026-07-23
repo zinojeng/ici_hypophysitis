@@ -1,0 +1,952 @@
+[
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Kobayashi2021_antibody_HLA.md",
+    "study_type": "Single-center case–control study (retrospective/prospective enrollment) with serum anti-pituitary antibody (APA) immunofluorescence and HLA genotyping; Nagoya University Hospital, Japan (UMIN000019024).",
+    "core_thesis": "In 62 ICI-treated patients, anti-pituitary antibodies (APAs) and susceptible HLA alleles differed by pituitary irAE subtype. Patients who developed ICI-induced isolated ACTH deficiency (ICI-IAD)—mostly driven by anti-PD-1 antibodies acting in the effector phase—commonly had pre-existing APAs at baseline, whereas patients who developed anti-CTLA-4 (ipilimumab)-induced hypophysitis (ICI-H) were APA-negative at baseline but seroconverted de novo during treatment (priming phase), 2–3 weeks before onset. Susceptible HLA alleles overlapped (HLA-Cw12, HLA-DR15) but were not identical between subtypes. Thus baseline APAs (for IAD) and treatment-emergent APAs plus susceptible HLA (for hypophysitis) could serve as predictive biomarkers.",
+    "key_findings": [
+      {
+        "statement": "Baseline APA positivity in ICI-IAD vs controls; APAs positive at baseline in 11/17 IAD patients but only 1/40 controls.",
+        "verbatim_numbers": "11 of 17 (64.7%) ... 1 of 40 (2.5%)"
+      },
+      {
+        "statement": "All ICI-H patients were APA-negative at baseline, but APAs converted to positive before onset in 3 of 4 tested patients several weeks after ipilimumab.",
+        "verbatim_numbers": "negative at baseline in all patients who developed ICI-H ... positive ... in 3 of 4 patients"
+      },
+      {
+        "statement": "At onset, APAs were positive in most IAD and hypophysitis patients.",
+        "verbatim_numbers": "15 of 17 (88.2%) and 4 of 5 (80%)"
+      },
+      {
+        "statement": "Baseline positive APAs had high specificity and positive predictive value for ICI-induced IAD diagnosis.",
+        "verbatim_numbers": "specificity (97.5%, 39/40) and positive predictive value (91.7%, 11/12)"
+      },
+      {
+        "statement": "APAs became positive 6–9 weeks after ipilimumab initiation (2–3 weeks before onset) in hypophysitis vs none of 12-week controls.",
+        "verbatim_numbers": "6–9 weeks ... 2–3 weeks before onset ... 75% (3/4) vs 0% (0/6), p<0.05"
+      },
+      {
+        "statement": "Causative-drug split of the 17 IAD patients: anti-PD-1 (nivolumab or pembrolizumab) predominated; the four IAD patients who seroconverted at onset were all on anti-PD-1.",
+        "verbatim_numbers": "13 developed IAD during anti-PD-1 ... 3 ... during ipilimumab ... 1 ... combination ... one nivolumab and three pembrolizumab"
+      },
+      {
+        "statement": "All five hypophysitis patients received anti-CTLA-4-containing therapy (ipilimumab alone or ipilimumab+nivolumab).",
+        "verbatim_numbers": "three developed hypophysitis during ipilimumab therapy and two ... combination therapy with ipilimumab and nivolumab"
+      },
+      {
+        "statement": "At baseline, APAs in IAD patients mainly targeted ACTH-secreting and FSH-secreting cells, with some TSH and LH recognition.",
+        "verbatim_numbers": "ACTH-secreting and follicle stimulating hormone (FSH)-secreting cells in all patients ... TSH-secreting (4/11) and luteinizing hormone (LH)-secreting cells (1/11)"
+      },
+      {
+        "statement": "At onset in the 15 APA-positive IAD patients, recognition broadened across cell types (ACTH, TSH, FSH, LH, GH, PRL).",
+        "verbatim_numbers": "ACTH ... 15, TSH 13, FSH 15, LH 12, GH 7, and PRL 1"
+      },
+      {
+        "statement": "HLA-Cw12 frequency significantly higher in IAD than controls.",
+        "verbatim_numbers": "7/17 (41.2%) vs 6/40 (15%), p<0.05"
+      },
+      {
+        "statement": "HLA-DR15 frequency significantly higher in IAD than controls.",
+        "verbatim_numbers": "10/17 (58.8%) vs 10/40 (25%), p<0.05"
+      },
+      {
+        "statement": "HLA-DQ7 significantly higher in IAD than controls (IAD-specific, absent in hypophysitis).",
+        "verbatim_numbers": "8/17 (47.1%) vs 7/40 (17.5%), p<0.05"
+      },
+      {
+        "statement": "HLA-DPw9 significantly higher in IAD than controls.",
+        "verbatim_numbers": "7/17 (41.2%) vs 5/40 (12.5%), p<0.05"
+      },
+      {
+        "statement": "HLA-Cw12 and HLA-DR15 both significantly higher in hypophysitis than controls.",
+        "verbatim_numbers": "HLA-Cw12 (4/5 (80%) vs 6/40 (15%), p<0.05 ... HLA-DR15 (4/5 (80%) vs 10/40 (25%), p<0.05"
+      }
+    ],
+    "mechanistic_contribution": "Provides a two-mechanism/paraneoplastic-autoimmunity model distinguishing the ICI classes. Anti-PD-1 antibodies act mainly in the effector phase, activating pre-existing autoreactive T cells—explaining high baseline APA prevalence in anti-PD-1-driven IAD, mirroring the authors' prior anti-thyroid-antibody findings. Anti-CTLA-4 antibodies (ipilimumab) act in the priming phase, provoking de novo autoimmunity against pituitary antigens—explaining APA seroconversion during treatment in hypophysitis (supported by prior CTLA-4 pituitary expression and autopsy T-cell/B-cell infiltration data, refs 8,9). Corticotroph selectivity: ACTH-secreting cells were recognized by APAs in all positive patients at baseline and onset, yet only ACTH function was clinically impaired despite broader cell recognition (TSH/FSH/LH/GH/PRL), suggesting cytotoxic T cells rather than humoral immunity disrupt corticotrophs. HLA: susceptible alleles overlapped (Cw12, DR15) but differed (DQ7 IAD-specific); distinct HLA (DQ8, DR53) associations of lymphocytic hypophysitis imply ICI-induced hypophysitis has a different pathogenesis. This study also uniquely used ICI-treated cancer patients (not a healthy Japanese database) as HLA controls.",
+    "definitional_or_guideline_stance": "Diagnostic definitions applied per Japan Endocrine Society guidelines. IAD defined by impaired ACTH response to CRH without other anterior pituitary hormone deficiencies. ACTH deficiency cut-off: decreased peak serum cortisol level (<18 µg/dL) plus impaired ACTH response (less than twofold of baseline) on CRH loading test (intravenous injection of 100 µg human corticorelin). Hypophysitis defined by pituitary enlargement plus multiple anterior pituitary hormone deficiencies. irAEs graded by CTCAE V.5.0; non-endocrine irAEs analyzed if grade >1. Statistical significance p<0.05. The paper proposes (not a formal guideline) that positive baseline APAs, treatment-emergent APAs, and susceptible HLA alleles could serve as predictive biomarkers.",
+    "clinical_care_implications": "Baseline APA testing could identify patients at high risk of ICI-induced IAD before treatment (high specificity 97.5% and PPV 91.7%), and serial APA monitoring plus susceptible HLA typing (Cw12, DR15) could flag impending anti-CTLA-4-induced hypophysitis, since seroconversion precedes onset by 2–3 weeks. Because no biomarker is yet clinically available and IIF-based APA testing requires human pituitary substrate available only in few labs, the authors recommend regular measurement of ACTH and cortisol levels when adrenal insufficiency is suspected. They call for identifying pituitary autoantigens to build a quantitative ELISA for wider APA measurement. Importantly, pituitary irAEs, though life-threatening (ACTH deficiency), are associated with better overall survival when treated appropriately with hormone substitution therapy (refs 4, 32)—so a predictive biomarker could improve management and prognosis. The referenced Faje 2018 (ref 32) notes high-dose glucocorticoids for ipilimumab-induced hypophysitis are associated with reduced survival in melanoma, supporting physiologic hormone replacement over high-dose steroids."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Kanie2021_paraneoplastic.md",
+    "study_type": "Retrospective single-center cohort study (20 consecutive patients) with mechanistic translational analyses (immunofluorescence, immunoblotting, POMC absorption, tumor immunohistochemistry)",
+    "core_thesis": "ICI-related hypophysitis, especially with PD-1/PD-L1 inhibitors, is mechanistically heterogeneous, and in a subset it arises as a form of paraneoplastic syndrome. The authors show that a fraction of patients harbor circulating anti-corticotroph (anti-POMC) autoantibodies whose tumors ectopically express ACTH, supporting a model where tumor-derived ectopic ACTH/POMC evokes autoreactive immunity that, amplified by ICI, selectively injures corticotrophs and causes ACTH deficiency. This mechanism is distinct from CTLA-4 inhibitor hypophysitis, which is driven by direct anti-CTLA-4 antibody binding to pituitary-expressed CTLA-4 and complement-dependent injury.",
+    "key_findings": [
+      {
+        "statement": "Twenty consecutive patients with ICI-related hypophysitis (2017-2019, Kobe University Hospital) were retrospectively analyzed; 18 received PD-1/PD-L1 inhibitors and 2 received combination CTLA-4 plus PD-1 inhibitors.",
+        "verbatim_numbers": "Twenty; between 2017 and 2019; Eighteen; two"
+      },
+      {
+        "statement": "Breakdown of ICI type: sixteen PD-1 inhibitor, two PD-L1 inhibitor, two combination CTLA-4 and PD-1 inhibitors.",
+        "verbatim_numbers": "Sixteen; two; two"
+      },
+      {
+        "statement": "All patients showed ACTH deficiency; additionally three showed TSH deficiency and one showed GnRH (LH/FSH) deficiency.",
+        "verbatim_numbers": "All; three; one"
+      },
+      {
+        "statement": "Anti-pituitary antibodies were detected in three of 20 patients (15%): two anti-corticotroph and one anti-somatotroph.",
+        "verbatim_numbers": "three patients (15%); two; one"
+      },
+      {
+        "statement": "10% of PD-1/PD-L1 inhibitor-related hypophysitis were associated with autoimmunity against corticotrophs (paraneoplastic form).",
+        "verbatim_numbers": "10%"
+      },
+      {
+        "statement": "The two anti-corticotroph antibody patients (cases #2 and #14) had autoantibodies recognizing POMC and their tumors (malignant melanoma and renal cell carcinoma) exhibited ectopic ACTH expression, while patients without the antibody did not.",
+        "verbatim_numbers": "case #2 and #14"
+      },
+      {
+        "statement": "Immunoblotting: sera of cases #2 and #14 specifically recognized a 29-kDa protein corresponding to POMC; no other patient or healthy control sera showed the band.",
+        "verbatim_numbers": "29-kDa"
+      },
+      {
+        "statement": "Average duration of ICI treatment before onset of hypophysitis differed by regimen: combination therapy 9.0 wk (range 8.5-9.5), PD-1 therapy 20.5 wk (range 12.3-36.3), PD-L1 therapy 54.0 wk (range 53.0-55.0).",
+        "verbatim_numbers": "9.0 wk (range, 8.5–9.5 wk); 20.5 wk (range, 12.3–36.3 wk); 54.0 wk (range, 53.0–55.0 wk)"
+      },
+      {
+        "statement": "Pituitary MRI was performed in 17 patients: slight enlargement in three, slight atrophy in three, no obvious abnormality in eleven.",
+        "verbatim_numbers": "17 patients; three; three; 11 patients"
+      },
+      {
+        "statement": "Six patients were already receiving levothyroxine, started before the hypophysitis diagnosis.",
+        "verbatim_numbers": "six patients"
+      },
+      {
+        "statement": "ACTH deficiency diagnostic criteria: basal serum cortisol less than 4 µg/dL with no rise in basal ACTH, and decreased peak serum cortisol (<18 µg/dL) with impaired ACTH response (<twofold of baseline) on CRH test; TSH deficiency defined by impaired TSH response (<10 µIU/mL) on TRH test.",
+        "verbatim_numbers": "less than 4 µg/dL; < 18 µg/dL; < twofold of baseline; < 10 µIU/mL"
+      },
+      {
+        "statement": "Provocative testing used insulin 0.05 unit/kg or CRH 100 µg, TRH 200 µg, LHRH 100 µg, and GHRP-2 100 µg.",
+        "verbatim_numbers": "0.05 unit/kg; 100 µg; 200 µg; 100 µg; 100 µg"
+      },
+      {
+        "statement": "POMC absorption test used serum at 1:20 incubated 24 h at 4 °C with or without 150 μg/mL recombinant human POMC; pre-absorption diminished corticotroph reactivity in cases #2 and #14.",
+        "verbatim_numbers": "1:20; 24 h; 4 °C; 150 μg/mL"
+      },
+      {
+        "statement": "Ectopic GH expression was NOT detected in the tumor of the patient with anti-somatotroph (anti-GH) antibody (case #11), who had ACTH, TSH, and LH/FSH deficiency but not GH deficiency.",
+        "verbatim_numbers": "one patient"
+      }
+    ],
+    "mechanistic_contribution": "Central contribution is a paraneoplastic model for PD-1/PD-L1 inhibitor hypophysitis distinct from the CTLA-4 mechanism. For CTLA-4 inhibitors, the paper reiterates (citing Iwama/Caturegli) that CTLA-4 is expressed in anterior pituitary cells, so anti-CTLA-4 antibody binds directly and induces complement-dependent pituitary cell injury, producing frequent multi-axis (TSH, LH/FSH plus ACTH) deficiency and pituitary enlargement with headache. For PD-1/PD-L1, because PD-1/PD-L1 is not expressed in the pituitary, direct injury cannot occur; instead the authors propose immune cross-reactivity/molecular mimicry: tumors ectopically express ACTH/POMC (not rare across cancers, whereas ectopic expression of other pituitary hormones is extremely rare), evoking autoreactive POMC-specific T cells and anti-corticotroph (anti-POMC) antibodies that, amplified by ICI, selectively destroy corticotrophs. This corticotroph-selective ectopic-ACTH mechanism explains the strong preference for isolated ACTH deficiency in PD-1/PD-L1 hypophysitis. Supporting elements cited: MHC class I presentation of endogenous pituitary epitopes enabling cytotoxic T-cell recognition, and prior IAD paraneoplastic case. The authors explicitly note only a subset had anti-corticotroph antibody, indicating additional (heterogeneous) mechanisms exist.",
+    "definitional_or_guideline_stance": "Diagnostic definitions applied per Japan Endocrine Society and endocrine-irAE guidelines: ACTH deficiency = basal serum cortisol <4 µg/dL with no increase in basal ACTH, and peak serum cortisol <18 µg/dL with ACTH response <twofold of baseline on CRH test; TSH deficiency = impaired TSH response <10 µIU/mL on TRH test. No new grading system or titer cutoff is proposed. For treatment, the paper endorses the guideline stance that physiological (replacement) rather than pharmacological glucocorticoid doses should be used for ICI-related hypophysitis unless severe visual disturbance or intolerable headache is present.",
+    "clinical_care_implications": "Screen for hypopituitarism (basal pituitary/peripheral hormones, provocation testing, MRI) in ICI-treated patients, recognizing that PD-1/PD-L1 hypophysitis typically presents as isolated ACTH deficiency and may occur late (PD-L1 onset ~54 weeks). Use physiological replacement-dose glucocorticoids rather than high pharmacological doses for ICI-related hypophysitis (which does not restore pituitary function), reserving high-dose steroids for severe visual disturbance or intolerable headache, because high-dose glucocorticoids may impair ICI efficacy and survival. Anti-corticotroph/anti-POMC autoantibodies and tumor ectopic ACTH expression are candidate biomarkers identifying a paraneoplastic subset; anti-pituitary antibody detection sensitivity is limited (mouse pituitary substrate). Exclude malignant metastasis when a sellar mass appears in an ICI-treated patient. Anti-somatotroph antibody appears to be a consequence rather than a driver and does not require anticipating GH deficiency."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Faje2018_highdose_survival.md",
+    "study_type": "Retrospective, multisite observational cohort study (Partners HealthCare / MGH) with Kaplan-Meier and univariate/multivariate Cox regression survival analyses; ipilimumab-induced hypophysitis in melanoma, comparing low-dose vs high-dose glucocorticoid exposure.",
+    "core_thesis": "Among 98 melanoma patients with ipilimumab-induced hypophysitis, higher glucocorticoid doses conferred no radiologic, endocrinologic, or symptomatic benefit yet were associated with markedly reduced overall survival and time to treatment failure. By studying patients who all had the SAME irAE but received varying steroid doses, the study removes the confounder that irAEs themselves signal better outcomes, and is the first to suggest high-dose glucocorticoids may blunt checkpoint inhibitor antitumor efficacy. The authors recommend against routine high-dose steroids for ipilimumab hypophysitis, reserving them for visual compromise or intractable headache.",
+    "key_findings": [
+      {
+        "statement": "Hypophysitis incidence is high with anti-CTLA-4 therapy but rare with PD-1/PD-L1 agents, framing the CTLA-4-specific phenotype.",
+        "verbatim_numbers": "may approach 12%"
+      },
+      {
+        "statement": "98 melanoma patients with ipilimumab-induced hypophysitis were identified retrospectively (from a query yielding 249 patients); 42 were previously reported.",
+        "verbatim_numbers": "98 patients; 249 patients; 42 of these patients"
+      },
+      {
+        "statement": "64 patients received ipilimumab monotherapy and formed the survival cohort; 34 received combination/sequential therapy.",
+        "verbatim_numbers": "Sixty-four patients; 34 patients"
+      },
+      {
+        "statement": "Low-dose glucocorticoid was defined as maximum average daily dose at or below 7.5 mg prednisone equivalent during the first 2 months after diagnosis; high-dose above this.",
+        "verbatim_numbers": "7.5 mg prednisone; initial 2 months"
+      },
+      {
+        "statement": "Median glucocorticoid dose was much higher in the HD group than the LD group in the total cohort.",
+        "verbatim_numbers": "5.5 mg (interquartile range [IR], 3.75-7.5 mg); 22.4 mg (IR, 11.0-35.7 mg)"
+      },
+      {
+        "statement": "Median glucocorticoid dose in the ipilimumab monotherapy LD vs HD subgroups.",
+        "verbatim_numbers": "5 mg (IR, 3.75-7.5 mg); 22.4 mg (IR, 13.2-36.5 mg)"
+      },
+      {
+        "statement": "Overall survival and time to treatment failure were significantly longer in LD vs HD (univariate).",
+        "verbatim_numbers": "hazard ratio, 0.24; P = .002; 0.28, P = .001"
+      },
+      {
+        "statement": "Median OS not reached in LD; HD median OS and TTF (abstract vs body figures for TTF differ: abstract 14.5 months, body 11.4 months).",
+        "verbatim_numbers": "23.3 and 14.5 months; 23.3 months (95% CI, 16.0-36.2 months); 11.4 months (95% CI, 7.1-19.4 months)"
+      },
+      {
+        "statement": "Multivariate Cox: LD status remained a significant predictor of greater OS and TTF after adjusting for age, sex, log-LDH, resection status, ECOG.",
+        "verbatim_numbers": "HR, 0.24 [95% CI, 0.07-0.62]; 0.31 [95% CI, 0.12-0.70]"
+      },
+      {
+        "statement": "Progression-free survival also significantly better in LD vs HD.",
+        "verbatim_numbers": "HR, 0.36; 95% CI, 0.14-0.77; P = .007; 35.0 months (95% CI, 14.4-77.8 months); 4.9 months (95% CI, 3.4-9.1 months)"
+      },
+      {
+        "statement": "All hypophysitis patients had improved OS vs non-hypophysitis patients; advantage retained even in the HD group.",
+        "verbatim_numbers": "28.2 vs 9.5 months; P = .0003; HD group versus the nonhypophysitis group (P = .02)"
+      },
+      {
+        "statement": "1-year and 2-year survival rates: hypophysitis vs no hypophysitis (monotherapy, n=64 vs n=217).",
+        "verbatim_numbers": "83% and 59%; 45% and 35%; n = 64; n = 217"
+      },
+      {
+        "statement": "Multiple pituitary hormone deficiencies at diagnosis were common; adrenal axis recovery was rare.",
+        "verbatim_numbers": "69 of 98 patients (70%); only 4 patients"
+      },
+      {
+        "statement": "Radiographic resolution of pituitary enlargement was rapid and independent of steroid dose; one case resolved in 4 days.",
+        "verbatim_numbers": "52% ... within 1 month; 82% ... within 2 months; 100% ... within 3 months; P = 1.00; after only 4 days"
+      },
+      {
+        "statement": "Diabetes insipidus was diagnosed in no patient (a hallmark distinguishing CTLA-4 anterior hypophysitis from posterior involvement).",
+        "verbatim_numbers": "0/98"
+      },
+      {
+        "statement": "Median time to diagnosis after ipilimumab initiation; LD diagnosed slightly later than HD.",
+        "verbatim_numbers": "9.8 weeks; 9.3 [6.9-11.8]; 10.8 [8.6-13.8]; .04"
+      },
+      {
+        "statement": "Persistent central hypothyroidism at follow-up was far more common in HD than LD.",
+        "verbatim_numbers": "Thyroid 44/98; 40/69; 4/29; < .0001"
+      },
+      {
+        "statement": "LDH strongly predicted mortality on multivariate analysis.",
+        "verbatim_numbers": "78.61; 3.34-1736.77; 0.008"
+      }
+    ],
+    "mechanistic_contribution": "Advances the paraneoplastic/immune-resistance framing of CTLA-4 vs PD-1 hypophysitis. CTLA-4 blockade stimulates interferon-gamma (INF-gamma), which protects against tumor development and signals through JAK1/JAK2; mutations in JAK1/JAK2 and defects in INF-gamma signaling confer resistance to both anti-CTLA-4 and anti-PD-1 therapy. INF-gamma upregulates beta-2 microglobulin to promote antigen presentation, and beta-2 microglobulin mutations impart resistance to CTLA-4 and PD-1 antibodies. Glucocorticoids inhibit IL-2 and INF-gamma cytokine signaling, providing a mechanistic rationale by which high-dose steroids could plausibly reduce CPI antitumor efficacy. The high hypophysitis incidence with anti-CTLA-4 (~12%) versus rarity with PD-1/PD-L1 underscores the CTLA-4-specific corticotroph/pituitary target. No autoantibody, HLA, or complement (guttate ectopic CTLA-4/type IV hypersensitivity) data are presented in this paper.",
+    "definitional_or_guideline_stance": "Provides operational diagnostic definitions used in the study: IH diagnosed by new hypopituitarism plus reversible pituitary enlargement after ipilimumab. Central adrenal insufficiency defined as early morning serum cortisol <3 µg/dL, peak cosyntropin-stimulated (250 µg) value <18 µg/dL, or random level <2 µg/dL with non-elevated ACTH. Low prolactin defined as below 3.3 ng/mL. Low-dose vs high-dose glucocorticoid threshold set at maximum average daily dose of 7.5 mg prednisone equivalent over the first 2 months; a peak-dose threshold of 15 mg prednisone equivalent also used in sensitivity analysis. No formal society guideline is issued, but the authors make an explicit management recommendation (below).",
+    "clinical_care_implications": "Authors recommend against routine use of high-dose glucocorticoids for ipilimumab-induced hypophysitis, reserving supraphysiologic doses for clinical indications such as visual compromise or perhaps intractable headache. Because pituitary enlargement is mild, visual effects extremely rare, surgery never required, and radiographic resolution occurs rapidly regardless of dose, high-dose steroids confer no radiologic, endocrinologic (hormone recovery), or symptomatic benefit. Management should instead emphasize physiologic hormone replacement of deficient axes (all anterior hormones except GH routinely replaced). Since higher steroid doses may blunt CPI antitumor efficacy, therapeutic parsimony and more tailored/lower-dose immunosuppression regimens are advocated, with potential extrapolation to management of other irAEs where feasible. Hypophysitis itself is a favorable prognostic marker (improved OS), so its occurrence should not automatically trigger aggressive immunosuppression."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Faje2014_ipi_cohort.md",
+    "study_type": "Retrospective single-center cohort study (tertiary referral center, Massachusetts General Hospital) of 154 metastatic melanoma patients treated with ipilimumab (CTLA-4 blocking antibody), March 2008–December 2013, with longitudinal clinical, biochemical, and radiological follow-up.",
+    "core_thesis": "Ipilimumab-induced hypophysitis (IH) occurred in 11% of a large melanoma cohort, with male gender and older age (but not cumulative Ipi dose) as risk factors. IH uniformly produced anterior hypopituitarism—notably universal central hypothyroidism—with diffuse pituitary enlargement that was sensitive and specific, often preceded clinical diagnosis, and resolved rapidly; hypopituitarism was usually persistent. IH was associated with longer survival (19.4 vs 8.8 months). The consistent central hypothyroidism plus the rarity of hypophysitis with nivolumab (PD-1 blockade) supports pituitary CTLA-4 expression (thyrotroph/lactotroph) as a mechanistic driver.",
+    "key_findings": [
+      {
+        "statement": "IH prevalence in the overall ipilimumab-treated melanoma cohort",
+        "verbatim_numbers": "17 of 154 patients (11.0%)"
+      },
+      {
+        "statement": "Male vs female prevalence of IH with odds ratio",
+        "verbatim_numbers": "15.6%, compared with 3.6% in females [P = .02, odds ratio 4.73 (95% confidence interval 1.27–30.79)]"
+      },
+      {
+        "statement": "Older age in IH vs remainder of cohort",
+        "verbatim_numbers": "68.2 ± 2.4 vs 59.9 ± 1.0 y, P = .005"
+      },
+      {
+        "statement": "Cumulative dose / treatment cycles did not differ between IH and no-IH groups",
+        "verbatim_numbers": "3.06 ± 0.18 vs 3.72 ± 0.23, respectively; P = .27"
+      },
+      {
+        "statement": "Median time to IH diagnosis after Ipi initiation",
+        "verbatim_numbers": "median of 8.4 weeks (interquartile range 6.9 to 10.3 wk)"
+      },
+      {
+        "statement": "Most IH patients received the standard 3 mg/kg dose rather than 10 mg/kg",
+        "verbatim_numbers": "13 of 17 ... 3 mg/kg (four patients received treatment with 10 mg/kg)"
+      },
+      {
+        "statement": "All IH patients had anterior hypopituitarism and none had diabetes insipidus; multiple deficiencies common",
+        "verbatim_numbers": "Multiple anterior pituitary hormone deficiencies were documented in 14 patients"
+      },
+      {
+        "statement": "Central hypothyroidism occurred universally in IH (corticotroph-nonselective but thyrotroph-consistent injury)",
+        "verbatim_numbers": "occurred in all cases of IH"
+      },
+      {
+        "statement": "Adrenal insufficiency frequency with ACTH suppression",
+        "verbatim_numbers": "observed in 7 of 14 patients ... all values were below 10 pg/mL"
+      },
+      {
+        "statement": "Diffuse pituitary enlargement present in all IH cases and preceded clinical diagnosis in a subset on retrospective MRI review",
+        "verbatim_numbers": "MRI demonstrated mild to moderate diffuse pituitary enlargement in all patients with IH ... preceded the clinical diagnosis of hypophysitis in eight patients"
+      },
+      {
+        "statement": "Specificity: pituitary enlargement essentially absent in non-IH Ipi patients with serial MRI",
+        "verbatim_numbers": "Pituitary enlargement did not occur in 26 of these patients"
+      },
+      {
+        "statement": "Rapid radiographic resolution of pituitary enlargement",
+        "verbatim_numbers": "observed in all patients (seven of seven) who underwent repeat imaging within 40 days ... resolved in one patient after only 12 days"
+      },
+      {
+        "statement": "Hypopituitarism persistent in most patients at last follow-up; recovery uncommon",
+        "verbatim_numbers": "persistent in most patients (13 of 17) ... Adrenal recovery occurred in one patient, thyroidal recovery ... in one patient, and gonadal function normalized in two patients"
+      },
+      {
+        "statement": "Median survival IH vs no-IH (borderline significance)",
+        "verbatim_numbers": "19.4 months, compared with 8.8 months in those without IH ... (P = .05)"
+      },
+      {
+        "statement": "Hyponatremia frequency and serum sodium nadir range in IH",
+        "verbatim_numbers": "Hyponatremia occurred in eight patients; serum sodium nadirs ranged from 113 to 134"
+      },
+      {
+        "statement": "High-dose glucocorticoid use and typical regimen",
+        "verbatim_numbers": "Fifteen patients were treated with high-dose glucocorticoids ... prednisone 60 mg daily, followed by a taper ... over ... (often 6–8 wk)"
+      },
+      {
+        "statement": "Median follow-up after Ipi initiation in IH patients",
+        "verbatim_numbers": "median ... 11.5 months (range 2.9–35.7 months)"
+      }
+    ],
+    "mechanistic_contribution": "Provides clinical support for a CTLA-4-specific pathogenesis distinct from PD-1/PD-L1 blockade. The consistent, universal development of central hypothyroidism in all IH cases complements the Iwama/Caturegli observation (ref 17) that CTLA-4 is expressed preferentially by thyrotropin-secreting (and lactotroph) cells in the anterior pituitary. The authors explicitly cite the comparative rarity of hypophysitis with nivolumab (anti-PD-1) to argue that pituitary (thyrotroph and lactotroph) expression of CTLA-4 mediates IH. Notably, of note, the paper frames injury as thyrotroph/lactotroph-associated rather than corticotroph-selective (central hypothyroidism universal in all cases; adrenal insufficiency in only 7 of 14; prolactin low in 12 of 13), which contrasts with the corticotroph-selective pattern later emphasized for PD-1/PD-L1 hypophysitis. No autoantibody, HLA, or histological/paraneoplastic data were generated (histological specimens have never been obtained in any reported IH case).",
+    "definitional_or_guideline_stance": "Diagnostic definition used: IH diagnosed by the combined presence of new hypopituitarism and pituitary enlargement after Ipi treatment. Biochemical cutoffs applied — central hypothyroidism: low serum FT4 with low or inappropriately normal TSH; adrenal insufficiency: morning serum cortisol below 3 µg/dL or peak iv cortrosyn-stimulated (250 µg) value below 18 µg/dL. Management stance: high-dose glucocorticoid therapy should be reserved for IH patients with significant hyponatremia, severe headache, or substantial pituitary enlargement abutting/approaching the optic chiasm — otherwise physiological replacement is recommended (no comparative evidence that high-dose is superior). In agreement with manufacturer (Yervoy package insert, ref 16) recommendations, thyroid function tests should be measured before each Ipi treatment cycle.",
+    "clinical_care_implications": "Screening/monitoring: routinely check thyroid function before each Ipi cycle; declining TSH/thyroid values or severe headache and fatigue should prompt MRI, pituitary function testing, and serum sodium evaluation. Radiology reports of brain MRIs in Ipi patients should routinely compare pituitary size with prior studies, since relative enlargement is sensitive/specific and can precede symptoms; however, routine MRI in asymptomatic patients is NOT recommended because most patients do not develop IH. Steroid strategy: reserve high-dose glucocorticoids for significant hyponatremia, severe headache, or substantial enlargement near the chiasm; otherwise use physiological replacement (high-dose did not improve hormonal recovery and fastest radiographic resolution—12 days—occurred in a patient on only mildly supraphysiological prednisone). Rechallenge: IH does not necessarily preclude further Ipi (three patients received additional cycles); in the absence of other IRAEs such as severe colitis, continued treatment is reasonable, though it may prolong symptoms like headache. Recovery/follow-up: anterior pituitary recovery is uncommon, so periodically reevaluate hormone deficiencies after IH resolution and attempt weaning, recognizing recovery likelihood declines with time. Persistence of pituitary enlargement beyond 2 months should raise suspicion for an alternative process such as metastatic disease. Prognostic: IH may positively predict longer survival."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_TheilerSchwetz2025_CORTICI_RCT.md",
+    "study_type": "Single-centre, open-label, randomised controlled trial (pilot RCT, 1:1 allocation, intention-to-treat), Medical University of Graz (CORTICI)",
+    "core_thesis": "This is the first RCT comparing high-dose glucocorticoid treatment (prednisolone 1 mg/kg tapered over 7 weeks) versus physiological glucocorticoid replacement (hydrocortisone 20 mg/day) in ICI-associated hypophysitis, with the primary outcome being frequency of hormonal axis recovery. Neither arm produced any recovery of adrenal insufficiency, and high-dose treatment caused a significant unfavourable effect on HbA1c plus adverse bone-turnover changes. The authors conclude glucocorticoid replacement is the go-to therapy and high-dose glucocorticoids should be reserved only for compressive symptoms.",
+    "key_findings": [
+      {
+        "statement": "20 patients were randomised (10 high-dose, 10 replacement); 2 in the high-dose arm discontinued before treatment initiation, leaving 18 analysed (8 high-dose, 10 replacement).",
+        "verbatim_numbers": "18 out of the 20 randomised patients finished the trial; eight completed high-dose, 10 glucocorticoid replacement"
+      },
+      {
+        "statement": "None of the patients in either group experienced recovery of adrenal insufficiency (primary endpoint).",
+        "verbatim_numbers": "None of the patients in neither group experienced a recovery in adrenal function"
+      },
+      {
+        "statement": "There was a significant, unfavourable treatment effect of high-dose glucocorticoid on HbA1c.",
+        "verbatim_numbers": "mean treatment effect 5.16, 95% confidence interval 0.31 to 10.02, p = 0.039"
+      },
+      {
+        "statement": "One patient in each group showed amelioration/resolution of hypogonadism; otherwise no axis recovered.",
+        "verbatim_numbers": "One patient in each group showed amelioration of hypogonadism"
+      },
+      {
+        "statement": "Baseline hormone deficiency pattern: isolated adrenal insufficiency in 12, additional hormone deficiencies in others; hyponatraemia in half.",
+        "verbatim_numbers": "12 had isolated adrenal insufficiency, and six had an additional hormone deficiency; Nine patients presented with hyponatraemia"
+      },
+      {
+        "statement": "MRI showed typical hypophysitis changes in only 2 of 18 patients; 2 had microadenomas; MRI performed 3 ± 3.5 weeks after visit 1.",
+        "verbatim_numbers": "only two out of 18 patients had typical signs of hypophysitis on MRI; MRI, which was performed 3 ± 3.5 weeks after visit 1"
+      },
+      {
+        "statement": "Toxicity grading distribution: 1 asymptomatic (grade 1), 10 grade 2, 6 grade 3, 1 grade 4.",
+        "verbatim_numbers": "10 patients had grade 2, six patients had grade 3, and one patient had grade 4 hypophysitis"
+      },
+      {
+        "statement": "Osteocalcin fell significantly in the high-dose group at 4 weeks vs baseline, not in replacement group.",
+        "verbatim_numbers": "20.3 ± 15.1 ng/mL at baseline vs. 8.8 ± 2.3 ng/mL after four weeks, p = 0.043"
+      },
+      {
+        "statement": "Both groups showed significant within-group increases in total and HDL cholesterol from baseline to visit 3.",
+        "verbatim_numbers": "total cholesterol: replacement p = 0.033, high-dose p = 0.025; HDL cholesterol: replacement p = 0.032, high-dose p = 0.012"
+      },
+      {
+        "statement": "No treatment effect on fasting glucose, lipids, or bone markers between groups.",
+        "verbatim_numbers": "Fasting glucose −5.8 (−17.9 to 6.2) 0.378"
+      },
+      {
+        "statement": "Baseline ACTH and cortisol did not differ between groups and showed no high-dose treatment effect at 8 weeks.",
+        "verbatim_numbers": "ACTH −0.30 (−2.49 to 1.90) 0.747; Cortisol 0.14 (−1.04 to 1.32) 0.575"
+      },
+      {
+        "statement": "Cancer/therapy mix: 11 of 18 had malignant melanoma; ICI regimens included nivolumab monotherapy, ipilimumab+nivolumab, nivolumab+relatlimab, pembrolizumab, atezolizumab.",
+        "verbatim_numbers": "11 had malignant melanoma; Six out of 18 patients received nivolumab alone, five were treated with a combination of ipilimumab and nivolumab, one patient received nivolumab plus relatlimab, five patients received pembrolizumab and one patient atezolizumab"
+      },
+      {
+        "statement": "Time on ICI to onset of hypophysitis (median, IQR) was similar between groups.",
+        "verbatim_numbers": "Replacement 5.5 (2.8-15.3) months; High-dose GC 5 (2.5-11.3) months"
+      },
+      {
+        "statement": "Enrolment period and trial completion dates.",
+        "verbatim_numbers": "Between 17th April 2019 and 16th September 2022; last visit completed in November 2022"
+      }
+    ],
+    "mechanistic_contribution": "The paper reiterates (from background literature, not its own data) the phenotypic distinction between CTLA-4 and PD-1 blockade: anti-CTLA-4 hypophysitis features ACTH deficiency most commonly, often with additional pituitary insufficiencies, whereas anti-PD-1 hypophysitis often presents with isolated ACTH deficiency. It notes incidence differences (0.4% after PD-1, up to 6.4% with combinations, up to 13.6% after CTLA-4) and time to onset of 9.3 to 25.8 weeks for CTLA-4. Importantly, the authors explicitly state their own cohort was too small to discriminate between CTLA-4 and PD-1/PD-L1 subgroups or draw conclusions on differences. The study contributes no new autoantibody, HLA, complement, or paraneoplastic mechanistic data; it emphasizes corticotroph-selective, non-recovering adrenal injury as the dominant and persistent lesion regardless of steroid dose.",
+    "definitional_or_guideline_stance": "Diagnostic cutoffs (per Fleseriu/Endocrine Society 2016): morning (8-9am) cortisol <3 µg/dL (=30 ng/mL =83 nmol/L) indicative of central adrenal insufficiency, >15 µg/dL (=150 ng/mL =414 nmol/L) excludes it; between 3 and 15 µg/dL perform corticotropin stimulation test with peak cortisol <18.1 µg/dL (=181 ng/mL =500 nmol/L) at 30 or 60 min indicating AI. Central hypothyroidism = low fT4 with low/normal/mildly elevated TSH. GH deficiency diagnosed on reduced IGF-1 (dynamic testing omitted due to malignancy contraindication to GH treatment). Diabetes insipidus excluded by absence of polyuria (>50 mL/kg/24h, 3.5 L/d in 70-kg person), urine osmolarity >600 mOsmol/L with serum osmolarity >295 mOsmol/L. Recovery defined as normalisation of target gland hormone and corresponding pituitary hormone after discontinuing replacement. Guideline stance: findings substantiate ESE/existing guidelines recommending glucocorticoid replacement, reserving high-dose glucocorticoids only for optic chiasm compression or severe compressive symptoms.",
+    "clinical_care_implications": "High-dose glucocorticoids do not restore adrenal function and cause harm (worsened HbA1c, adverse bone turnover/osteocalcin, potential detrimental effect on ICI efficacy and survival), so physiological glucocorticoid replacement (hydrocortisone 20 mg/day, 15 mg morning + 5 mg lunchtime) is the treatment of choice; high-dose therapy is reserved only for compressive symptoms. Regular structured endocrine screening in ICI patients enables early diagnosis and averts adrenal crisis. New-onset hyponatraemia (present in ~half of patients, resolving after treatment) can serve as a widely/quickly available diagnostic aid to trigger glucocorticoid replacement before cortisol results return; treatment should never be delayed pending hormone results. MRI is mandatory to exclude adenoma/metastases but a normal MRI does not rule out hypophysitis (typical changes in only 2/18; abnormalities in ~18% historically). A watch-and-wait strategy is warranted for gonadal/thyroid axes to distinguish transient illness-related from true hypophysitis. Practical sequencing: start thyroid hormone 3-4 days after glucocorticoid to avoid precipitating adrenal crisis; defer sex-steroid replacement to week 4 if hypogonadism persists; equip all patients with sick-day rules and a hydrocortisone emergency kit."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Caturegli2016_autopsy.md",
+    "study_type": "Human autopsy case series (6 CTLA-4-blockade-treated cancer patients) with immunohistochemistry/immunofluorescence, plus a surgical-pathology and normal-pituitary validation cohort; mechanistic pathology study",
+    "core_thesis": "This is the first pathologically proven report of hypophysitis secondary to CTLA-4 blockade, based on autopsy of six cancer patients. It proposes that therapeutically administered anti-CTLA-4 antibody binds CTLA-4 antigen expressed on pituitary endocrine cells and triggers combined type II (IgG-dependent complement fixation and phagocytosis) and type IV (T-cell-dependent) hypersensitivity, producing an aggressive necrotizing hypophysitis. Patients who express the highest pituitary CTLA-4 levels are hypothesized to be at greatest risk, making this a paraneoplastic/pharmacologically-triggered autoimmune model distinct from primary hypophysitis.",
+    "key_findings": [
+      {
+        "statement": "Hypophysitis secondary to CTLA-4 blockade now occurs at an incidence of approximately 10% of treated cancer patients; pathogenesis previously unknown with no prior pituitary pathologic examination reported.",
+        "verbatim_numbers": "approximately 10%"
+      },
+      {
+        "statement": "Six autopsy pituitary glands were analyzed: one with clinical and pathologic hypophysitis (index case 1), one with mild lymphocytic infiltration but no clinical signs (case 6), and four with normal pituitary structure and function (cases 2-5).",
+        "verbatim_numbers": "six; one; one; four"
+      },
+      {
+        "statement": "Validation cohort confirmed pituitary CTLA-4 expression in surgical pituitary adenomas and normal pituitary glands; expression varied greatly and did not differ among groups.",
+        "verbatim_numbers": "37 surgical pituitary adenomas and 11 normal pituitary glands"
+      },
+      {
+        "statement": "CTLA-4-blockade (secondary) hypophysitis predilects males and older ages versus primary hypophysitis, partly reflecting cancer demographics.",
+        "verbatim_numbers": "F:M 28:100 (1:4) vs 718:287 (2.5:1), P<0.001; mean age 59 ± 13 vs 41 ± 16, P<0.001"
+      },
+      {
+        "statement": "Secondary hypophysitis develops a mean of 10 ± 5 weeks after the first antibody injection.",
+        "verbatim_numbers": "10 ± 5 weeks"
+      },
+      {
+        "statement": "At diagnosis, secondary hypophysitis shows pronounced multi-axis deficits far exceeding primary forms for cortisol, thyroid, and gonadal axes.",
+        "verbatim_numbers": "secondary hypocortisolism 91 (85/93); secondary hypothyroidism 84 (80/95), P<0.001; secondary hypogonadism 83 (65/78), P<0.001"
+      },
+      {
+        "statement": "Central diabetes insipidus is essentially absent in secondary hypophysitis, contrasting sharply with primary; posterior pituitary was normal in the index case.",
+        "verbatim_numbers": "central diabetes insipidus 1 (1/75) vs 39 (320/813), P<0.001; published cases 1 (0.9%) of 116"
+      },
+      {
+        "statement": "MRI is normal in about a fifth of secondary hypophysitis patients, unlike primary where it is almost always abnormal; index case pituitary was mildly enlarged with necrotic hypointensities.",
+        "verbatim_numbers": "Normal MRI 23 (20/88) vs 2 (13/646); pituitary height 6.08 mm (reference 4.87 ± 0.95 mm)"
+      },
+      {
+        "statement": "The index case (79-year-old woman, pleural mesothelioma) received tremelimumab and after the third injection developed adrenal insufficiency and central hypothyroidism with severe hyponatremia.",
+        "verbatim_numbers": "79-year-old; tremelimumab 10 mg/kg every 4 weeks; hyponatremia 112 mEq/L (135 to 150); cortisol 3.1 µg/dL (5 to 25); ACTH 12.9 pg/mL (5 to 46); free T3 1.38 pg/mL (2.3 to 4.2); TSH 0.023 mU/L (0.55 to 4.78)"
+      },
+      {
+        "statement": "The index case pituitary showed near-complete destruction of the anterior gland with extensive necrosis and fibrosis; only rare acidophil/GH-producing endocrine cells remained, gonadotrophs and thyrotrophs absent.",
+        "verbatim_numbers": "approximately 30% of the parenchyma"
+      },
+      {
+        "statement": "Type IV evidence: marked lymphocytic infiltration (CD4+ T cells and CD20+ B cells), ectopic lymphoid follicles, and emperipolesis; the five ipilimumab cases all received the same dose without hypophysitis signs.",
+        "verbatim_numbers": "five metastatic melanoma patients; ipilimumab all at 3 mg/kg"
+      },
+      {
+        "statement": "Type II evidence: heavy CD68+ macrophage infiltration phagocytosing endocrine-cell fragments, IgG2 (tremelimumab is IgG2) bound to remaining pituitary cells with no IgG1 staining, and complement C4d deposited on pituitary cells and vessels only in the index case.",
+        "verbatim_numbers": "IgG2; IgG1; C4d"
+      },
+      {
+        "statement": "CTLA-4 was expressed strongly in the index case's remaining endocrine cells; by double immunofluorescence in case 6, CTLA-4-positive cells were about 1.5% of total endocrine cells and included gonadotrophs and thyrotrophs; expression appeared Foxp3-independent.",
+        "verbatim_numbers": "approximately 1.5%"
+      },
+      {
+        "statement": "CTLA-4 semiquantitative expression was scored on a continuous 0-300 scale; the optimized anti-CTLA-4 antibody (clone 14D3) worked at 2.5 µg/mL.",
+        "verbatim_numbers": "0 (no cell stained) to 300 (all cells stained strongly); 2.5 µg/mL"
+      },
+      {
+        "statement": "A total of 1005 primary hypophysitis patients (1917-June 2016) versus 127 published CTLA-4-blockade secondary cases plus this case; necrotizing variant is rare in both.",
+        "verbatim_numbers": "1005; 127 + this case; necrotizing 0.6 (4/674) primary vs 0.8 (1/128) secondary"
+      }
+    ],
+    "mechanistic_contribution": "This paper provides the first histopathologic mechanism for CTLA-4-blockade hypophysitis: therapeutically injected anti-CTLA-4 antibody binds CTLA-4 antigen aberrantly expressed on a subset of adenohypophyseal endocrine cells, forming immune complexes that recruit C1q, activate the classical complement pathway (C3, C3d, C4d), and drive macrophage phagocytosis (type II) alongside autoreactive T-cell infiltration (type IV), producing necrotizing destruction. It documents antibody-isotype specificity of injury (IgG2 tremelimumab deposited on pituitary cells with C4d, no IgG1), establishing a paraneoplastic/pharmacologically-triggered autoimmune model. It contrasts CTLA-4 (pituitary endocrine-cell expression, function unknown, cytosolic granular) with the T-cell role of CTLA-4 on regulatory/effector T cells, and notes that anti-PD-1/PD-L1 agents only rarely cause hypophysitis. It raises the open question of how anti-CTLA-4 antibodies reach an apparently intracellular/cytosolic target, and links inter-individual pituitary CTLA-4 expression variation (and CTLA-4 SNPs) to differential risk.",
+    "definitional_or_guideline_stance": "No formal diagnostic criteria, grading system, or numeric cutoffs are established. The paper introduces a semiquantitative continuous CTLA-4 immunohistochemistry score from 0 to 300 for research use, and classifies CTLA-4-blockade hypophysitis pathogenetically as combined type II and type IV hypersensitivity (a necrotizing pathologic variant), distinguishing it from autoimmune primary hypophysitis. It does not issue clinical practice guideline recommendations.",
+    "clinical_care_implications": "Secondary CTLA-4-blockade hypophysitis is hard to diagnose and requires a high index of suspicion, since presentation is insidious with vague cortisol-deficiency symptoms overlapping cancer, visual disturbance and diabetes insipidus are rare, and MRI is normal in about a fifth of cases. The authors propose CTLA-4 genotyping and assessment of pituitary CTLA-4 expression to stratify patients undergoing immunotherapy both for therapy response and for hypophysitis risk, with those expressing the highest pituitary CTLA-4 hypothesized to be at greatest risk of aggressive necrotizing disease. Regarding steroids, they caution that although systemic high-dose glucocorticoids are of proven efficacy in primary hypophysitis and are considered efficacious here, they might not be beneficial in CTLA-4-related hypophysitis; most patients acquire permanent hypopituitarism and cannot discontinue glucocorticoid replacement because of persistent secondary adrenal insufficiency (pituitary function rarely recovers)."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Min2015_steroid_nobenefit.md",
+    "study_type": "Single-institution retrospective cohort study (chart review) of 25 patients with ipilimumab (anti–CTLA-4) monotherapy-related hypophysitis at Dana-Farber/Brigham and Women's Hospital, August 21, 2008 to February 5, 2014; descriptive statistics with Fisher exact test and Kaplan–Meier survival analysis.",
+    "core_thesis": "In ipilimumab-related hypophysitis, systemic high-dose corticosteroid (HDS) therapy did not improve endocrine outcomes (frequency of resolution or time to resolution) compared with replacement-dose corticosteroids, and did not improve — and was numerically associated with worse — overall survival. Secondary adrenal insufficiency (corticotroph deficiency) never recovered regardless of HDS use, whereas other axes recovered variably. The authors recommend hormone replacement without routine systemic HDS for ipilimumab-related hypophysitis, reserving HDS for other indications.",
+    "key_findings": [
+      {
+        "statement": "Overall incidence of ipilimumab-related hypophysitis among patients on ipilimumab monotherapy",
+        "verbatim_numbers": "25 patients (13%; 95% CI, 9%–19%)"
+      },
+      {
+        "statement": "Incidence higher in males than females (male:female phenotype opposite to classic lymphocytic hypophysitis)",
+        "verbatim_numbers": "16.1% (19/118) in males and 8.7% (6/69) in females; total 13.3%"
+      },
+      {
+        "statement": "Median time to onset of hypophysitis after starting ipilimumab",
+        "verbatim_numbers": "9 weeks (range, 5–36 weeks)"
+      },
+      {
+        "statement": "Ipilimumab dosing of the cohort",
+        "verbatim_numbers": "17 received 3 mg/kg ipilimumab and 8 received 10 mg/kg ipilimumab ... every 3 weeks"
+      },
+      {
+        "statement": "Secondary adrenal insufficiency and secondary hypothyroidism were the most common deficits, each with 88% incidence, and secondary AI never resolved (corticotroph-selective, permanent injury)",
+        "verbatim_numbers": "incidence of 88% for each; Resolution of ... secondary adrenal insufficiency ... 0%; 0 (0.0); 0/10 and 0/12"
+      },
+      {
+        "statement": "Resolution frequencies of the various deficits/manifestations (corticotroph axis uniquely non-recovering)",
+        "verbatim_numbers": "pituitary enlargement 73% (11/15), secondary adrenal insufficiency 0%, secondary hypothyroidism 64% (14/22), male secondary hypogonadism 45%, hyponatremia 92%"
+      },
+      {
+        "statement": "All patients with secondary AI who had later adrenal function testing showed persistent adrenal insufficiency 2–12 months after HDS withdrawal",
+        "verbatim_numbers": "13 patients had morning paired ACTH and cortisol levels tested 2 to 12 months after HDS withdrawal. All 13 patients ... demonstrated persistent adrenal insufficiency"
+      },
+      {
+        "statement": "HDS trended toward LESS resolution of secondary hypothyroidism versus no HDS (non-significant)",
+        "verbatim_numbers": "46% versus 89%, Fisher exact P = 0.07"
+      },
+      {
+        "statement": "Overall incidence of pituitary enlargement; normalized on follow-up imaging in most",
+        "verbatim_numbers": "60% (15/25); Normalization of pituitary size ... 11 of 15 patients (73%) ... in 2 to 27 weeks"
+      },
+      {
+        "statement": "More than half of hypophysitis patients had coexisting hyponatremia, which resolved frequently and quickly",
+        "verbatim_numbers": "14 (56%); Resolution 12 (92.3); Time to resolution 3.5 (1–10)"
+      },
+      {
+        "statement": "Fifteen of 25 patients received HDS (for hypophysitis, other irAEs, or brain metastasis); agents and doses",
+        "verbatim_numbers": "15 patients received HDS ... hypophysitis (n = 5), other irAE (n = 8), or brain metastasis (n = 2); dexamethasone (n = 4, dose: 4–24 mg daily; duration: 3–12 weeks), prednisone (n = 9, dose: 40–100 mg daily; duration: 2–14 weeks), hydrocortisone (n = 1; dose: 60 mg daily; duration: 3 weeks)"
+      },
+      {
+        "statement": "Toxicity grade distribution comparable between HDS and replacement-dose groups (severity did not explain outcome)",
+        "verbatim_numbers": "HDS: grade 2 6 of 15 (40%; 95% CI, 16%–68%), grade 3/4 9 of 15 (60%; 95% CI, 32%–84%); replacement: grade 2 7 of 10 (70%; 95% CI, 35%–93%), grade 3/4 3 of 10 (30%; 95% CI, 7%–65%)"
+      },
+      {
+        "statement": "One-year overall survival for whole cohort exceeded prior ipilimumab trials; no significant survival difference between HDS and no-HDS arms (numerically worse with HDS)",
+        "verbatim_numbers": "83% (7.7%) for the full cohort, and 80% (10.8%) and 89% (10.5%) in patients who did or did not receive HDS; Log-rank P = 0.33"
+      },
+      {
+        "statement": "Deaths during study, all attributed to underlying metastatic melanoma",
+        "verbatim_numbers": "4 of 15 (27%) patients in the HDS ... died, whereas one of 10 (10%) ... did not receive HDS died"
+      },
+      {
+        "statement": "Median follow-up in the hypophysitis cohort",
+        "verbatim_numbers": "14.2 months (95% CI, 9.7–18.2 months)"
+      },
+      {
+        "statement": "Discontinuation of ipilimumab did not affect hypophysitis outcome; some endocrinopathies even resolved during ongoing ipilimumab therapy",
+        "verbatim_numbers": "6 patients in whom ipilimumab was discontinued, the frequency of resolution ... 33% (2/6 and 1/3)"
+      }
+    ],
+    "mechanistic_contribution": "Provides phenotypic evidence distinguishing CTLA-4–blockade hypophysitis from classic autoimmune/lymphocytic hypophysitis: ipilimumab hypophysitis is male-predominant (16.1% vs 8.7%), opposite to the 1:6 male:female ratio of lymphocytic adenohypophysitis. It supports a corticotroph-selective, essentially permanent injury signature — secondary adrenal insufficiency (ACTH/corticotroph axis) resolved in 0% of patients and 13/13 tested showed persistent AI after HDS withdrawal, whereas thyrotroph, gonadotroph and pituitary-size abnormalities recovered variably. It cites the Iwama/Caturegli translational work (ref 18) showing pituitary CTLA-4 expression mediates hypophysitis and that a CTLA-4–blocking antibody induces lymphocytic infiltration in mouse pituitary. The paper does NOT address anti–PD-1/PD-L1 mechanism directly beyond excluding such patients; it does not discuss anti-pituitary autoantibodies, complement, HLA typing, or a paraneoplastic model. It frames unclear cross-talk between glucocorticoid receptor activation and CTLA-4 inhibition.",
+    "definitional_or_guideline_stance": "Diagnostic definition used: hypophysitis diagnosed by either imaging evidence of pituitary enlargement OR biochemical evidence of anterior pituitary hormone deficiency after ipilimumab (low target-gland hormone — cortisol, thyroxine, sex steroids, IGF-I — with low or inappropriately normal corresponding pituitary hormone). Replacement-dose corticosteroid defined as daily dose not higher than 30 mg hydrocortisone or equivalent; systemic HDS defined as more than 30 mg hydrocortisone (or equivalent) daily for more than one week. Resolution defined as normalization of both target-gland and pituitary hormone levels after discontinuation of replacement. Time to onset = weeks from first ipilimumab dose to hypophysitis diagnosis. Toxicity graded 1–5 per Corsello and colleagues (modified): 1 asymptomatic; 2 symptomatic/hormone replacement indicated; 3 severe/hospitalization; 4 life-threatening; 5 death. Statistical significance P < 0.05. Guideline stance: challenges the then-standard recommendation of systemic HDS for ipilimumab hypophysitis, recommending instead hormone replacement without routine systemic HDS.",
+    "clinical_care_implications": "For ipilimumab-related hypophysitis, initiate physiologic hormone replacement (glucocorticoid, levothyroxine, and sex-steroid replacement as needed) rather than routine systemic high-dose corticosteroids, since HDS did not improve resolution frequency or time to resolution and did not benefit — and may trend against — survival; replacement doses in non-HDS patients substantially improved headache and fatigue. Reserve HDS for other indications (mass-effect symptoms, other severe irAEs, brain metastasis). Counsel patients that secondary adrenal insufficiency is essentially permanent (0% recovery; lifelong glucocorticoid replacement expected), whereas central hypothyroidism, hypogonadism, hyponatremia, and pituitary enlargement often recover. Anticipate onset around 9 weeks (range 5–36) after starting ipilimumab, warranting screening of ACTH-cortisol and thyroid axes during this window; consider male sex a higher-risk phenotype. Continuing ipilimumab or its discontinuation does not clearly change hypophysitis outcome, so hypophysitis management need not mandate stopping therapy. Persistent adrenal insufficiency after HDS may reflect hypophysitis, HDS-induced adrenal suppression, or both, so paired morning ACTH/cortisol testing after steroid withdrawal is advised to confirm the axis status."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Iwama2014_CTLA4_mechanism.md",
+    "study_type": "Translational mechanistic study combining a murine model (SJL/J and C57BL/6J mice injected with a CTLA-4 blocking antibody) with a human cohort of 20 advanced-cancer patients treated with ipilimumab and human autopsy pituitary tissue.",
+    "core_thesis": "Ipilimumab-induced hypophysitis is an on-target effect: CTLA-4 antigen is expressed \"ectopically\" on a subset of pituitary endocrine cells (predominantly PRL- and TSH-secreting), and a CTLA-4 blocking antibody bound to this antigen triggers type II hypersensitivity with classical-pathway complement activation (C3, C3d, C4d deposition), lymphocytic/macrophage infiltration, and circulating pituitary autoantibodies. Patients with clinical hypophysitis develop pituitary antibodies (negative at baseline) targeting predominantly thyrotropin-, FSH-, and corticotropin-secreting cells, providing both a mechanism and a diagnostic tool. The IgG1 subclass of ipilimumab (complement-fixing) helps explain why it causes hypophysitis more often than IgG2 tremelimumab.",
+    "key_findings": [
+      {
+        "statement": "Ipilimumab induces hypophysitis in about 4% of patients across 21 clinical trials (summarized in table S1) using ipilimumab, range 1% to 25%.",
+        "verbatim_numbers": "about 4% of patients; Twenty-one clinical trials; mean incidence of 4% (106 of 2853 patients); range from 1% (14) to 25% (15)"
+      },
+      {
+        "statement": "In the murine model, anti-CTLA-4-injected pituitaries showed markedly greater mononuclear cell infiltration than controls.",
+        "verbatim_numbers": "30 ± 9 cells per high-power field versus 3 ± 1 (P = 0.001)"
+      },
+      {
+        "statement": "Pituitary antibodies developed after CTLA-4 antibody injection, recognizing a fraction of total adenohypophyseal cells, and a subset of PRL- and ACTH-secreting cells.",
+        "verbatim_numbers": "8 ± 2% of the total adenohypophyseal cell population; 3 ± 1% of PRL-secreting cells; 2 ± 1% of ACTH-secreting cells"
+      },
+      {
+        "statement": "In the 20-patient cohort (12 melanoma, 8 prostate; 7 with hypophysitis, 13 without), pituitary antibodies were negative at baseline and developed in all 7 hypophysitis patients but none of the 13 without hypophysitis.",
+        "verbatim_numbers": "20 patients; 12 melanoma and 8 prostate; 7 with a clinical diagnosis of hypophysitis and 13 without it"
+      },
+      {
+        "statement": "Human pituitary autoantibodies predominantly recognized thyrotropin-secreting cells (all 7), with less frequent FSH- and ACTH-cell recognition, associated with functional axis defects.",
+        "verbatim_numbers": "thyrotroph (all seven patients), gonadotroph (three of seven), corticotroph (four of seven), or somatotroph (three of seven)"
+      },
+      {
+        "statement": "CTLA-4 mRNA was detected in all 10 murine pituitary glands by qPCR, lower than spleen and thymus but higher than thyroid.",
+        "verbatim_numbers": "all 10 murine pituitary glands; lower than that observed in the lymphoid-rich spleen (P = 0.0002) and thymus (P = 0.0002); higher (P = 0.0001) than that observed in the thyroid"
+      },
+      {
+        "statement": "By double immunofluorescence in mice, CTLA-4 was expressed in a subset of PRL- and TSH-secreting cells but absent in GH-, ACTH-, FSH-secreting and folliculo-stellate cells.",
+        "verbatim_numbers": "PRL-secreting (2 ± 1%); TSH-secreting (3 ± 2%)"
+      },
+      {
+        "statement": "Flow cytometry of pooled C57BL/6J pituitaries confirmed CTLA-4 in PRL- and TSH-stained cells after gating on live, CD45-negative cells.",
+        "verbatim_numbers": "live cells (68%); CD45-negative cells (91% of live cells); about 20 and 2% of the total nonhematopoietic cells; CTLA-4 in about 3% of the PRL-stained cells; 3% of the TSH-stained cells; about 3% of PRL-secreting cells and 1% of TSH-secreting cells"
+      },
+      {
+        "statement": "A single injection of the CTLA-4 antibody caused complement deposition (C3, C3d, C4d) on PRL- and TSH-secreting cells, absent with control IgG, confirmed in C57BL/6J.",
+        "verbatim_numbers": "1 mg; Two days after; C3 4 ± 1% and C3d 7 ± 2% of PRL-secreting cells; C4d 6 ± 2% of PRL-secreting and TSH-secreting cells"
+      },
+      {
+        "statement": "No CTLA-4 protein signal was found for T-cell/hematopoietic markers in pituitary, and autopsy human pituitaries had rare parenchymal T lymphocytes, supporting nonhematopoietic pituitary CTLA-4 expression.",
+        "verbatim_numbers": "normal human pituitary glands collected at autopsy (n = 7); average of four cells (range, 0 to 8) in four microscopy fields analyzed at ×20"
+      },
+      {
+        "statement": "Tremelimumab (IgG2) causes hypophysitis less often than ipilimumab (IgG1), consistent with weaker complement fixation.",
+        "verbatim_numbers": "tremelimumab (table S4) 10 of 917 patients, 1%; ipilimumab 106 of 2853 patients, 4%"
+      },
+      {
+        "statement": "Murine model dosing regimen and its human-equivalent conversion.",
+        "verbatim_numbers": "SJL/J mice (n = 9); 100 µg three times a week (days 0, 1, and 3) for a total of 5 weeks; 1.5 mg per mouse over a period of 6 weeks; four ipilimumab injections of 3 mg/kg; control SJL/J mice (n = 6)"
+      },
+      {
+        "statement": "Human patients received ipilimumab at 3 or 10 mg/kg; hypophysitis typically develops 6 to 8 weeks after initiation.",
+        "verbatim_numbers": "3 or 10 mg/kg; usually develops 6 to 8 weeks after ipilimumab initiation; Weeks to hypophysitis diagnosis ranged 6 to 36"
+      },
+      {
+        "statement": "Pituitary function (serum PRL) remained normal in the mouse model, and infiltration was focal/interstitial without disrupting architecture, indicating an initial phase; no infiltration in thyroid, liver, colon, or skin.",
+        "verbatim_numbers": "serum PRL levels (table S2) remained normal"
+      }
+    ],
+    "mechanistic_contribution": "This is a foundational mechanistic paper establishing that CTLA-4 blockade causes hypophysitis via a direct, on-target action rather than purely systemic T-cell activation. It demonstrates noncanonical (ectopic) pituitary expression of CTLA-4 antigen at both mRNA and protein levels, selectively in PRL- and TSH-secreting endocrine cells (not GH/ACTH/FSH cells or folliculo-stellate cells). It proposes and provides indirect evidence for a type II hypersensitivity/paraneoplastic-like model: CTLA-4 antibody binds cognate antigen on pituitary cells, C1q binds the antibody Fc, the classical complement pathway activates (C3, C3d, C4d covalent deposition), and inflammatory leukocytes are recruited. It links antibody subclass biology to differential toxicity: ipilimumab (IgG1, complement-fixing) causes hypophysitis at 4% versus tremelimumab (IgG2, weaker complement activation) at 1%. The paper does not address PD-1/PD-L1 mechanism directly.",
+    "definitional_or_guideline_stance": "No formal diagnostic criteria or grading system is proposed; the authors explicitly note the lack of uniformly accepted criteria for diagnosing hypophysitis in cancer immunotherapy. Operational laboratory cutoffs used to define deficiencies: secondary hypothyroidism = decreased free T4 <0.8 ng/dl with low/normal/modestly elevated (<10 mIU/ml) TSH; secondary hypogonadism = estradiol <20 pg/ml or testosterone <100 ng/dl with low/inappropriately normal gonadotropins; secondary hypoadrenalism = morning (7 to 9 a.m.) cortisol <3 µg/dl (83 nM); decreased PRL = serum <3 ng/dl; GH function estimated by age/gender-adjusted IGF-1. The paper advocates measuring pituitary autoantibodies as an additional diagnostic tool.",
+    "clinical_care_implications": "Measuring circulating anti-pituitary antibodies (absent at baseline, developing with hypophysitis and targeting TSH-, FSH-, and ACTH-secreting cells) is proposed as an additional diagnostic tool for secondary hypophysitis. The authors call for systematic assessment of pituitary function including dynamic endocrine testing, since patients do not currently undergo systematic testing and subclinical deficiencies (especially in thyroid, adrenal, gonadal, GH/IGF-1 axes) are missed, particularly without dynamic testing. They endorse refining and implementing hypophysitis diagnostic/screening algorithms for patients on CTLA-4 blockade. Mechanistically, they suggest that engineering CTLA-4 blocking antibodies that lack complement-fixing ability could reduce the incidence of immune-related adverse events including hypophysitis. The paper does not provide specific steroid dose, recovery, rechallenge, or survival data."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Bando2024_ACTH_fluctuation.md",
+    "study_type": "Retrospective single-center cohort / short report (electronic medical record review, Kobe University Hospital)",
+    "core_thesis": "In patients who develop ICI-related hypophysitis (ICI-RH), plasma ACTH is transiently elevated before the onset of secondary adrenal insufficiency, whereas cortisol does not rise commensurately and no ACTH elevation occurs in patients without ICI-RH. The authors hypothesized this mirrors the fluctuating hormone pattern of ICI-related thyroiditis. They conclude that monitoring ACTH trends and fluctuations may help predict ICI-RH onset, giving a window to prevent life-threatening adrenal crisis.",
+    "key_findings": [
+      {
+        "statement": "Total patients retrieved from EMR who used ICI at least once and had ACTH/cortisol measured at least twice; of these, number diagnosed with ICI-RH.",
+        "verbatim_numbers": "202 patients ... 43 patients were diagnosed with ICI-RH"
+      },
+      {
+        "statement": "Final analyzable ICI-RH patients (sufficient 3-point data, no glucocorticoid history) and non-ICI-RH comparison group.",
+        "verbatim_numbers": "26 and 62 patients with ICI-RH and non-ICI-RH"
+      },
+      {
+        "statement": "Plasma ACTH rose significantly from pre to peak before ICI-RH onset (1.72-fold increase).",
+        "verbatim_numbers": "37.4 (29.9–48.3) (pre) to 64.4 (46.5–106.2) (peak) pg/mL (1.72–fold increase, p=0.0026)"
+      },
+      {
+        "statement": "Cortisol did not rise significantly between pre and peak in ICI-RH patients.",
+        "verbatim_numbers": "11.8 (10.4–15.2) (pre) and 14.5 (11.5–16.5) (peak) μg/dL, respectively; p=0.1742"
+      },
+      {
+        "statement": "ACTH/cortisol ratio rose significantly pre to peak in ICI-RH.",
+        "verbatim_numbers": "3.30 (2.17–4.11) (pre) and 4.60 (3.33–7.01) (peak), respectively; p=0.0070"
+      },
+      {
+        "statement": "Timing: ICI initiation to ACTH peak, and ACTH peak to ICI-RH onset.",
+        "verbatim_numbers": "49 (28–127) and 70 (39–186) days"
+      },
+      {
+        "statement": "At ICI-RH onset, ACTH and cortisol dropped sharply (from Table 2), confirming secondary adrenal insufficiency.",
+        "verbatim_numbers": "ACTH 4.6 (2.8–7.9); Cortisol 0.9 (0.5–4.6)"
+      },
+      {
+        "statement": "Eosinophil fraction at peak ACTH was within reference range in most; only three patients showed elevation, and these three were in the non-ACTH-elevated group with shorter time to onset.",
+        "verbatim_numbers": "2.8% (1.4%–5.9%) (reference range: <7%) ... three patients (12.7, 13.0, and 25.0%) ... 18, 39, and 52 days"
+      },
+      {
+        "statement": "Brain MRI showed no pituitary enlargement in any imaged ICI-RH patient.",
+        "verbatim_numbers": "21 patients; no signs of pituitary enlargement"
+      },
+      {
+        "statement": "In non-ICI-RH patients, no ACTH elevation from pre to peak (maximum ACTH during follow-up used).",
+        "verbatim_numbers": "31.6 (21.1–37.3) (pre) ... 36.5 (24.3–50.9) (peak); time to peak 77 (39–227) days"
+      },
+      {
+        "statement": "Frequency and timing of ICI-RH differ by drug class: anti-CTLA-4 vs anti-PD-1/PD-L1.",
+        "verbatim_numbers": "anti-CTLA-4 ... 5%–10% with a median onset of 9–12 weeks ... anti-PD-1 ... PD-L1 ... <1% with a median onset of 26 weeks"
+      },
+      {
+        "statement": "Secondary adrenal insufficiency accounts for the majority of ICI-RH cases.",
+        "verbatim_numbers": "secondary adrenal insufficiency accounts for 83% of ICI-RH cases"
+      },
+      {
+        "statement": "ICI-related thyroiditis co-occurrence rates were similar between groups.",
+        "verbatim_numbers": "5, 19.2% ... 13, 20.1%"
+      },
+      {
+        "statement": "Follow-up duration tended longer in ICI-RH group but not significantly different.",
+        "verbatim_numbers": "28.0 (19.5–46.0) ... 19.0 (10.8–35.5) months; p=0.082"
+      },
+      {
+        "statement": "Figure 2 between-group comparison at peak: ACTH and ACTH/cortisol ratio higher in ICI-RH, cortisol not different.",
+        "verbatim_numbers": "P<0.0001 (ACTH), P=0.3779 (cortisol), P<0.0001 (ACTH/cortisol ratio)"
+      }
+    ],
+    "mechanistic_contribution": "Reinforces the CTLA-4 vs PD-1/PD-L1 phenotypic split: anti-CTLA-4 Ab-RH causes panhypopituitarism (secondary hypothyroidism, hypogonadotropic hypogonadism, secondary adrenal insufficiency), whereas anti-PD-1/PD-L1 Ab-RH predominantly causes isolated ACTH deficiency, attributed to different underlying mechanisms. In this predominantly anti-PD-1/PD-L1 (nivolumab-heavy) cohort, all ICI-RH patients had isolated ACTH deficiency with other pituitary hormones unaffected, i.e., corticotroph-selective injury. The paper's novel mechanistic contribution is documenting a transient pre-onset ACTH surge with blunted cortisol response, and it proposes explanations tied to the paraneoplastic model: (1) predominance of a bioinactive/weakly steroidogenic ACTH isoform (ACTH(22-39) less steroidogenic than ACTH(1-24)), and (2) effluence of bioinactive ACTH from tumor tissue that ectopically expresses POMC/ACTH as shared epitopes, so immune responses target both tumor and pituitary corticotrophs (paraneoplastic autoimmune hypophysitis, anti-corticotroph antibody). It references GNAL and ITM2B autoantibodies (Tahir et al.) as ICI-RH biomarkers not yet routinely measurable. No HLA or complement data are presented.",
+    "definitional_or_guideline_stance": "No new diagnostic cutoffs or guideline recommendations are established. ICI-RH diagnosis was made using previously reported diagnostic criteria (ref 14, Kanie 2021); isolated ACTH deficiency was diagnosed as previously described (ref 15, Andrioli 2006). The 1.72-fold median ACTH increase was used only as a post hoc internal split (ACTH-increased group >1.72 vs non-increased <1.72) for exploratory subgroup analysis, not proposed as a validated clinical threshold. Eosinophil reference range cited as <7%. Statistical significance set at p<0.05.",
+    "clinical_care_implications": "Supports serial monitoring of fasting AM plasma ACTH (and the ACTH/cortisol ratio) in patients on ICIs as a potential predictive signal: a transient ACTH rise precedes ICI-RH onset by a median of 70 days (range wide), providing a window in which heightened attention to adrenal insufficiency symptoms (appetite loss, abdominal pain, extreme fatigue mimicking sepsis/brain metastasis/cachexia) may prevent adrenal crisis. Because ICI-RH mostly manifests as isolated ACTH deficiency without pituitary enlargement on MRI, and because eosinophilia/cortisol decline appear only once adrenal insufficiency is already developing, ACTH-trend monitoring is proposed as an earlier marker. The authors caution that cortisol changes might be detectable only with more sensitive tests (nocturnal or urinary cortisol), that glucocorticoid use must be accounted for (steroid withdrawal can transiently raise ACTH), and that most ICI-RH develops within ~18 months of ICI initiation, framing the recommended surveillance window. Prospective large-scale studies are needed to define predictive performance and cutoffs. No rechallenge or steroid-dose-vs-survival guidance is provided."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Patel2024_corticotroph.md",
+    "study_type": "Retrospective single-centre observational audit (University Hospital Plymouth, UK), January 2013 to September 2023; cohort of 37 patients with ICI-induced hypophysitis drawn from 954 ICI-treated patients, followed longitudinally with serial pituitary testing and MRI.",
+    "core_thesis": "ICI-induced (immune-related) hypophysitis behaves as a specific disease of pituitary corticotrophs: it causes permanent, non-recovering ACTH/cortisol deficiency while sparing other anterior pituitary axes long-term. A distinctive, transient MRI abnormality (anterior-pituitary linear striations) maps to the region richest in corticotrophs, supporting a cell-type-selective immune attack. Other pituitary defects (mild hyperprolactinaemia, hypogonadotrophic hypogonadism) at presentation are transient bystander effects rather than direct destruction. The endocrine consequence is a permanent defect in ACTH and therefore cortisol production requiring lifelong glucocorticoid replacement.",
+    "key_findings": [
+      {
+        "statement": "Of all patients receiving ICI therapy during the study period, developed HPA-axis dysfunction / IR hypophysitis (prevalence).",
+        "verbatim_numbers": "Nine hundred and fifty-four patients received ICI therapy; 37 (a prevalence of 3.9%)"
+      },
+      {
+        "statement": "Cohort demographics: mean/median age and male predominance.",
+        "verbatim_numbers": "mean age was 65 years, and 70% were male; median age of the population... was 65 years; Thirty per cent... female... 70% were male"
+      },
+      {
+        "statement": "Most affected patients had metastatic malignancy; melanoma was the most common cancer.",
+        "verbatim_numbers": "About 86.5% of the total patients affected were treated for metastatic malignancies; Sixty-five per cent... malignant melanoma"
+      },
+      {
+        "statement": "Deaths during follow-up were due to primary cancer, not glucocorticoid replacement.",
+        "verbatim_numbers": "Ten of the 37 patients died during follow-up; There have been no adverse events related to glucocorticoid replacement"
+      },
+      {
+        "statement": "Median interval to onset of symptoms after starting ICI, with wide range including a very late presenter.",
+        "verbatim_numbers": "median interval of 4 months; shortest period was 3 weeks... longest interval was 13 months; one individual presented with hypophysitis 5 years after starting"
+      },
+      {
+        "statement": "Time after start of immunotherapy to symptom development in weeks (Table 2).",
+        "verbatim_numbers": "16 (range 3–60)"
+      },
+      {
+        "statement": "No recovery of cortisol or ACTH in any individual on repeated testing; whole living cohort remains on glucocorticoid replacement; formal testing at >3 years showed no improvement.",
+        "verbatim_numbers": "no recovery in cortisol or ACTH for any individual; Formal testing... available for ten individuals at >3 years, with no evidence of improvement"
+      },
+      {
+        "statement": "Follow-up duration of the cohort since development of pituitary disease.",
+        "verbatim_numbers": "median of 35 months, with a range of 6–68 months; median of 3.5 years and a maximum of 6.5 years"
+      },
+      {
+        "statement": "ACTH was universally low where measured, confirming central (secondary) rather than primary adrenal disease; no primary autoimmune adrenal disease found.",
+        "verbatim_numbers": "ACTH was measured simultaneously... for 28 individuals and was <10 ng/L in all cases; low ACTH 29/29; No cases of primary autoimmune adrenal disease"
+      },
+      {
+        "statement": "Single- versus dual-agent immunotherapy distribution; all dual-agent patients received PD-1 + CTLA-4 combination.",
+        "verbatim_numbers": "Single 10 (27); Dual 27 (73); PD1-therapy + CTLA-4 therapy 27/37 (73); single agents: PD-1 7, PDL-1 1, CTLA-4 2"
+      },
+      {
+        "statement": "IGF-1 (GH-axis surrogate) was normal in all tested; low IGF1 proportion at presentation.",
+        "verbatim_numbers": "normal in 26/26 people; Proportion with low IGF1 (%) 0/26"
+      },
+      {
+        "statement": "Other anterior pituitary defects at presentation were variable and transient: raised prolactin and hypogonadotrophic hypogonadism.",
+        "verbatim_numbers": "Raised prolactin 5/31 (16); Prolactin mean (s.d.) 953 (264) miu/L; hypogonadotrophic hypogonadism 8/34 (24)"
+      },
+      {
+        "statement": "Two men had mildly low testosterone with inappropriately normal gonadotrophins; not replaced.",
+        "verbatim_numbers": "Total testosterone concentrations were 5.1 and 6.2 nmol/L"
+      },
+      {
+        "statement": "Primary hypothyroidism was common and either preceded or coincided with hypophysitis; secondary hypothyroidism less common.",
+        "verbatim_numbers": "Primary hypothyroid 16/37 (43); Secondary hypothyroid 4/37 (11); Half of this cohort had developed primary thyroid disease"
+      },
+      {
+        "statement": "A distinctive transient anterior-pituitary linear/striation MRI abnormality was seen in a subset, not visible on later scans.",
+        "verbatim_numbers": "specific abnormality seen in 7 of 27 scans; Striations/linear abnormality within anterior pituitary 7/27... 0/13; not visible on any of the scans performed more than 3 months after the likely onset"
+      },
+      {
+        "statement": "Pituitary or stalk enlargement occurred in one-third of initial scans, all in dual-agent (PD-1+CTLA-4) patients, and resolved on repeat imaging; none reached optic apparatus.",
+        "verbatim_numbers": "pituitary enlargement 7/27... 0/13; pituitary stalk enlargement 7/27... 0/13; All of these cases received dual-agent therapy"
+      },
+      {
+        "statement": "Hospital admission rate and symptom frequencies at presentation.",
+        "verbatim_numbers": "Yes 19 (51%); Fatigue 23 (62%); Nausea 11 (30%); Headache 10 (27%); Hypotensive symptoms 8 (22%); hyponatraemia 5 (14%)"
+      },
+      {
+        "statement": "Steroid exposure prior to endocrine testing and reasons; Synacthen threshold used to exclude insufficiency.",
+        "verbatim_numbers": "On steroid therapy prior to endocrine testing Yes 13 (35), No 23 (62); increase in cortisol by at least 200 nmol/L to at least 440 nmol/L at 30 min or 60 min"
+      }
+    ],
+    "mechanistic_contribution": "Advances a corticotroph-selective (cell-type-specific) injury model of IR hypophysitis: cortisol/ACTH loss is universal and permanent (no recovery over a median 3.5 years, max 6.5 years), while other axis defects (mild hyperprolactinaemia, hypogonadotrophic hypogonadism, secondary hypothyroidism) are transient bystander effects that resolve, arguing against whole-gland destruction. Links this to anatomy: citing immunohistology (ref 21), corticotrophs are concentrated in the anterior and middle pituitary (GH cells lateral, prolactin cells posterior), and the transient anterior-pituitary linear striations on MRI co-localise with the corticotroph-rich zone, physically supporting targeted immune attack. Positions IR hypophysitis as a distinct entity from classical lymphocytic, granulomatous, and necrotising hypophysitis (closest to lymphocytic pathophysiologically but radiologically distinct). Notes all cases of pituitary/stalk enlargement occurred with dual PD-1 + CTLA-4 therapy, but the study was underpowered to show significant differences between drug classes or single vs multiple agents. Does not measure autoantibodies, complement, or HLA types (HLA raised only via cited ref 16, Quandt).",
+    "definitional_or_guideline_stance": "Diagnostic thresholds applied: cortisol insufficiency excluded by a rise of at least 200 nmol/L to at least 440 nmol/L at 30 or 60 min on 250 mcg short Synacthen; a non-stimulated 09:00 h cortisol accepted if significantly low (<100 nmol/L, and <50 nmol/L cited in results) without stimulation; ACTH considered low at <10 ng/L. Inclusion required endocrine or radiological evidence of pituitary disease consistent with hypophysitis and/or low ACTH. Practical stance (not a formal guideline): ACTH should be measured alongside cortisol to distinguish central pituitary disease from primary adrenal disease (prior series that omitted ACTH may have misdiagnosed pituitary disease as adrenal); absence of MRI abnormality does not argue against the diagnosis of IR hypophysitis. No new formal grading criteria or guideline recommendations are issued.",
+    "clinical_care_implications": "Screen ICI-treated patients (especially dual PD-1+CTLA-4) for central adrenal insufficiency, recognising insidious onset with a median of 4 months but a range from 3 weeks to as late as 5 years, so ongoing vigilance is needed. Measure ACTH simultaneously with cortisol to confirm central origin and avoid misdiagnosing pituitary disease as primary adrenal disease. Use dynamic testing (short Synacthen) after any therapeutic/tapering glucocorticoids are stopped or reduced to physiological replacement, withholding the morning hydrocortisone dose until after sampling, and cancel the test if inhaled/topical/eye-drop steroids were taken. Expect the corticotroph defect to be permanent — counsel patients on lifelong glucocorticoid replacement — while other anterior pituitary axis abnormalities are often transient and may not require permanent treatment, so avoid over-treating transient hypogonadism/hyperprolactinaemia. For imaging, use dedicated fine-slice pituitary-protocol MRI early (the diagnostic anterior striations and gland/stalk enlargement resolve and are typically not seen beyond 3 months after onset); a normal MRI does not exclude the diagnosis. ICI therapy was generally paused during acute illness and safely restarted; glucocorticoid replacement was not associated with adverse events. AVP/copeptin testing was not needed as no posterior pituitary (diabetes insipidus) involvement was found."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Percik2020_isolatedACTH.md",
+    "study_type": "Retrospective single-center cohort study (tertiary cancer center, Sheba Medical Center, Israel; Jan 2015–Oct 2018), with multivariable logistic regression and log-rank analysis. Journal pre-proof, Autoimmunity Reviews (2019/2020).",
+    "core_thesis": "Isolated ACTH deficiency (IAD) — a very rare endocrinopathy before the immunotherapy era — has become the dominant checkpoint-inhibitor-related autoimmune HPA-axis injury causing cortisol deficiency, outnumbering classic hypophysitis in this cohort. IAD presents subtly (mainly asthenia) with preserved mineralocorticoid function, so it is easily missed despite being life-threatening. The strongest risk factors are combined/sequential exposure to both PD-1/PD-L1 and ipilimumab (CTLA-4 blockade in any combination) and female gender. The authors argue corticotroph-selective damage represents a distinct entity along a spectrum with hypophysitis and adrenalitis, requiring a complete anterior-pituitary-plus-target-gland profile because the ACTH stimulation test cannot localize the lesion.",
+    "key_findings": [
+      {
+        "statement": "Among the full ICI-treated cohort, IAD occurred in 14 patients and hypophysitis in 6, with no adrenalitis identified; IAD was thus the dominant HPA-axis endocrinopathy.",
+        "verbatim_numbers": "Among 1615 patients, fourteen (0.87%) patients developed isolated adrecocorticotrophic hormone deficiency (IAD), six (0.37%) - hypophysitis"
+      },
+      {
+        "statement": "Hypocortisolemia was documented in a small fraction of the ICI cohort; categorization was concordant between two endocrinologists in most cases with a third adjudicating the rest.",
+        "verbatim_numbers": "Hypocortisolemia was documented in 76 (4.7%) patients... concordant between the two endocrinologists in 60 patients (78%)... remaining 16 inconclusive cases"
+      },
+      {
+        "statement": "Combined exposure to PD-1/PD-L1 and ipilimumab markedly increased IAD odds versus a single drug class in multivariable analysis.",
+        "verbatim_numbers": "exposed to PD-1/PD-L1 and Ipilimumab vs only PD-1/PD-L1 (OR 6.98, 95% CI 2.38-20.47, p<0.001)"
+      },
+      {
+        "statement": "Female gender was an independent risk factor for developing IAD.",
+        "verbatim_numbers": "higher among women vs. men (odds ratio [OR] 3.67, 95% confidence interval [CI] 1.13-11.84, p=0.03)"
+      },
+      {
+        "statement": "IAD risk rose with the number of ICI types received, and IAD patients had received more ICI types on average.",
+        "verbatim_numbers": "0.4%, 2.8% and 6.1% in patients receiving 1, 2 and 3 types of ICIs, respectively, p<0.001... 1.79±0.70 vs 1.20±0.44 respectively, p=0.007"
+      },
+      {
+        "statement": "Ipilimumab in any combination raised IAD risk, but ipilimumab monotherapy produced zero cases (excluded from the model for lack of events).",
+        "verbatim_numbers": "Treatment with Ipilimumab, in any combination... (3.0% vs. 0.4%, p=0.001)... none of the patients receiving Ipilimumab as a monotherapy (0/17) developed IAD... (3.2% vs. 0.4%, respectively, p<0.001)"
+      },
+      {
+        "statement": "IAD group demographics and prevalence with confidence interval.",
+        "verbatim_numbers": "10 women and 4 men, with a median age of 58 years (range 30-78)... prevalence of IAD was 0.87% (95% confidence interval [CI] 0.4-1.32%)"
+      },
+      {
+        "statement": "IAD presented late after ICI initiation, after several treatment cycles.",
+        "verbatim_numbers": "Median time from initiation of ICIs to documentation of hypocortisolemia was 5.8 months (range 3-16 months), after an average of 8 ICI cycles (range 4-17)"
+      },
+      {
+        "statement": "Presenting symptoms were non-specific; asthenia was universal and salt-craving absent, consistent with preserved mineralocorticoid axis.",
+        "verbatim_numbers": "Asthenia was a universal complaint (100%), followed by anorexia (64%), nausea or vomiting (64%), diarrhea (50%), myalgia (36%), weight loss (21%) and depression (7%)"
+      },
+      {
+        "statement": "Objective signs at diagnosis were modest: few hypotensive, some hyponatremic, some eosinophilic; no hypoglycemia or hyperkalemia.",
+        "verbatim_numbers": "Two patients were hypotensive at diagnosis, eight were hyponatremic, and five patients had eosinophilia. Hypoglycemia or hyperkalemia were not documented"
+      },
+      {
+        "statement": "Adrenal imaging showed volume reduction reflecting lost ACTH trophic effect, without increased FDG uptake (arguing against adrenalitis).",
+        "verbatim_numbers": "mean reduction of 14.7% and 17.6% of baseline volume in right and left adrenal respectively... P value = 0.021 (Rt. Adrenal); P value = 0.0069 (Lt. Adrenal)"
+      },
+      {
+        "statement": "All patients were treated with a simplified physiologic glucocorticoid regimen with rapid symptomatic relief and no adrenal crises.",
+        "verbatim_numbers": "5 mg prednisone once a day for all patients. All but one patient reported immediate and significant relief... None of the patients developed an adrenal crisis"
+      },
+      {
+        "statement": "IAD was frequently the sole irAE; when other irAEs occurred they preceded IAD.",
+        "verbatim_numbers": "In nine patients (64.3%) IAD was the sole documented irAE, while five (35.7%) experienced additional autoimmune adverse effects, all of which preceded IAD"
+      },
+      {
+        "statement": "Tumor responses were often favorable and IAD did not require stopping or delaying immunotherapy.",
+        "verbatim_numbers": "four patients achieved a complete response... 3 patients achieved partial response, 2 achieved disease stabilization and 5 patients progressed... did not necessitate treatment discontinuation or delay in any"
+      },
+      {
+        "statement": "Considering IAD a subtype of hypophysitis, its prevalence among ipilimumab-treated patients approached the classically reported hypophysitis rate.",
+        "verbatim_numbers": "we observed 5% prevalence among patients treated with Ipilimumab, approaching the 8% prevalence previously reported"
+      }
+    ],
+    "mechanistic_contribution": "The paper frames ICI HPA-axis injury as a spectrum with three anatomically distinct loci: diffuse hypophysitis (>=3 pituitary axes down), isolated corticotroph damage (IAD), and adrenalitis (Figure 5 model, with each entity mapped onto a 2x5 cube of anterior-pituitary axes over target glands). It positions IAD as a corticotroph-selective lesion — low/inappropriately normal ACTH with all other pituitary axes and aldosterone intact — considered a subtype of lymphocytic hypophysitis. Phenotypically it links CTLA-4 blockade (ipilimumab, in any combination or sequence) plus PD-1/PD-L1 to the highest IAD risk, while ipilimumab monotherapy caused none, and notes hypophysitis is classically CTLA-4-associated. Dynamic pituitary MRI in 4 patients showed transient gland enlargement/bulkiness then shrinkage (inflammatory/infiltrative signature). Anti-21-hydroxylase antibodies were measured (Table 2, several positive) but adrenal FDG-PET showed no uptake and adrenals atrophied, arguing the injury is central (corticotroph) rather than adrenal. The authors explicitly state they could not resolve why some patients develop isolated corticotroph injury versus generalized hypophysitis, leaving the immune mechanism open. No HLA or complement or paraneoplastic autoantibody data are presented.",
+    "definitional_or_guideline_stance": "IAD defined as an abnormal ACTH stimulation test OR low morning serum cortisol (<138 nmol/L) with low (<5 pg/ml) to inappropriately normal ACTH, plus intact other pituitary axes and normal aldosterone. Hypocortisolemia defined as plasma cortisol <138 nmol/L (local normal range 138-690 nmol/L). Hypophysitis defined as >=3 subnormal pituitary axes. ACTH (Synacthen) stimulation test: 250 mcg IV, cortisol at 0/30/60 min; proper response = plasma cortisol >500 ng/ml at 30 minutes. Hyponatremia defined as Na <135 meq/l; eosinophilia as absolute eosinophil count >0.5 K/microL. Diagnostic recommendation (Figure 5): the Synacthen/ACTH stimulation test does NOT discriminate primary from secondary adrenal insufficiency, so localization requires a complete endocrine profile including ACTH, TSH, LH, FSH, GH, prolactin, cortisol, aldosterone, renin, fT4, IGF-1, total testosterone (men) and estradiol (women).",
+    "clinical_care_implications": "Maintain a high index of suspicion for IAD in ICI-treated patients — especially women and anyone exposed to ipilimumab plus PD-1/PD-L1 in combination or sequence — because non-specific asthenia/anorexia/GI symptoms overlap with cancer itself and preserved mineralocorticoid function masks the classic Addisonian picture (no salt-craving, hyperkalemia, or hypoglycemia). Educate oncologists, primary-care physicians and other providers to recognize the entity. Diagnostically, do not rely on the ACTH/Synacthen stimulation test to localize the lesion once adrenal insufficiency is established; obtain a full anterior-pituitary and target-gland hormone panel to distinguish hypophysitis vs isolated corticotroph damage vs adrenalitis. Management: physiologic glucocorticoid replacement (here a simplified 5 mg prednisone once daily) with sick-day rules and crisis education gives rapid symptom relief; IAD does not require discontinuing or delaying immunotherapy and tumor responses can remain excellent. Imaging clues include dynamic pituitary enlargement/shrinkage on MRI and adrenal volume loss without FDG uptake. IAD is permanent (secondary adrenal insufficiency), warranting lifelong replacement rather than rechallenge concerns; the paper does not address steroid dose vs recovery/survival trade-offs or biomarker-based screening beyond the endocrine profile."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Quandt2023_HLA_spectrum.md",
+    "study_type": "Retrospective multicenter clinical research cohort study (case identification + HLA association study) — UCSF primary cohort (n=49) plus expanded cohort (n=55) with UCLA and Yale cases; MRI re-review and HLA typing",
+    "core_thesis": "CPI-induced hypophysitis is a clinically heterogeneous irAE whose phenotype differs by checkpoint target: CTLA-4 exposure produces faster onset, more thyroid-axis involvement, and more pituitary MRI enlargement than PD-1/PD-L1 monotherapy, with effect modification by sex. The authors report the first HLA association in an American cohort — HLA DQ0602 is over-represented in CPI-hypophysitis (distinct from the DQ8/DR53 seen in sporadic lymphocytic hypophysitis) — suggesting a genetic/autoimmune susceptibility. They propose corticotroph-selective autoimmune injury (analogous to beta-cell injury in CPI-diabetes) and note that CTLA-4 vs PD-1/PD-L1 differences may reflect distinct mechanisms (direct complement/ADCC-mediated pituitary targeting for CTLA-4 vs a paraneoplastic/HLA-restricted autoantibody model).",
+    "key_findings": [
+      {
+        "statement": "49 patients identified with CPI-hypophysitis at UCSF; mean age, majority men, majority Caucasian, melanoma most common cancer",
+        "verbatim_numbers": "Forty-nine patients; Mean age was 61.3 years; 61.2% were men; 81.6% were Caucasian; 38.8% had melanoma"
+      },
+      {
+        "statement": "CTLA-4 exposure vs PD-1/PD-L1 monotherapy: faster time to hypophysitis (median days) and higher odds of abnormal pituitary on MRI",
+        "verbatim_numbers": "median 84 vs 185 days, P < .01; odds ratio 7.00, P = .03"
+      },
+      {
+        "statement": "Treatment distribution at hypophysitis diagnosis: CTLA-4 exposed (mono or combo) vs PD-1/PD-L1 monotherapy",
+        "verbatim_numbers": "Twenty-seven (55.5%) exposed to CTLA-4 inhibitors, monotherapy 8 [16.3%] or combination with PD-1 19 [38.7%]; 22 (44.5%) PD-1 monotherapy 19 [38.7%] or PD-L1 monotherapy 3 [6.1%]"
+      },
+      {
+        "statement": "Central adrenal insufficiency was universal and never recovered; ACTH below reference in all not on glucocorticoids; all who had cosyntropin testing failed",
+        "verbatim_numbers": "Serum ACTH below reference range in all 47 patients; failed 250 microgram cosyntropin stimulation test (68% of the cohort); All 32 patients who underwent a cosyntropin stimulation test failed; No patient had recovery of the pituitary-adrenal function; 0 Recovered"
+      },
+      {
+        "statement": "Thyroid abnormalities more common with CTLA-4 exposure; all central-hypothyroidism-pattern cases occurred in CTLA-4 exposed patients",
+        "verbatim_numbers": "76.5% vs 31.2% P = .02; TFT Changes Consistent with Central Hypothyroidism 8/33 24.24, 8/17 47.06 vs 0/16 0.00, P = .00"
+      },
+      {
+        "statement": "Among 33 without pre-existing thyroid disease, 18 had new low TSH/fT4; 10 mild recovered spontaneously (nonthyroidal illness), 8 met central hypothyroidism criteria, 3 of whom recovered untreated and 5 were treated with levothyroxine",
+        "verbatim_numbers": "18 (54%); 10 had mild thyroid function abnormalities; Eight patients; 3 were not treated... spontaneously recovered; remaining 5 patients treated acutely with levothyroxine"
+      },
+      {
+        "statement": "Central hypothyroidism defined by TSH and fT4 cutoffs relative to normal ranges",
+        "verbatim_numbers": "TSH ≤0.1 mIU/L (normal range, 0.45-4.12 mIU/L) and/or a fT4 ≤7 pmol/L (normal range, 10-18 pmol/L)"
+      },
+      {
+        "statement": "Hypogonadotrophic hypogonadism prevalence and partial recovery; no sex or CPI-type difference",
+        "verbatim_numbers": "35 of 49; 8 (22.9%); 2/15 women and 6/20 men; Of the 6 who had follow-up testing, 2 showed recovery"
+      },
+      {
+        "statement": "Prolactin abnormalities at diagnosis; elevated normalized but low levels persisted",
+        "verbatim_numbers": "42 of 49; 31 patients had normal PRL; 5 (11.9%) elevated; 6 (14.3%) decreased"
+      },
+      {
+        "statement": "Median time to diagnosis overall; sex-by-CPI onset ordering and hazard ratios; interaction p-value",
+        "verbatim_numbers": "median time to diagnosis for the cohort was 105 days; 84 days (IQR 65, 105) vs 185 days (IQR 125, 235; P < .01); Men CTLA-4 84 days, women CTLA-4 91.5 days, women PD-1/PD-L1 162 days, men PD-1/PD-L1 189 days; P for interaction = .068; hazard ratio men 7.87, women 2.69"
+      },
+      {
+        "statement": "MRI enlargement at diagnosis far more common with CTLA-4 exposure than PD-1/PD-L1 monotherapy",
+        "verbatim_numbers": "Only 22% of PD-1/PD-L1... enlarged gland vs 72.22% of CTLA-4 inhibitor–exposed; Fisher exact P value .03; within-40-day OR 9.10, 0.02, 1.39, 59.62"
+      },
+      {
+        "statement": "MRI appearance evolves over course; enlarged most common at diagnosis but abnormalities persist in follow-up (a minority remain enlarged or become empty sella)",
+        "verbatim_numbers": "at diagnosis 55.6% enlarged, 37.0% normal, 7.4% empty or partially empty; follow-up 23.8% enlarged, 57.1% normal, 19.1% empty or partially empty; persistently enlarged follow-up MRI range 54 to 586 days"
+      },
+      {
+        "statement": "HLA typing completed and DQ0602 over-represented in CPI-hypophysitis vs Caucasian American population and vs UCSF CPI controls",
+        "verbatim_numbers": "HLA typing was done on 55 subjects; DQ0602 39.4% vs 21.5%, P = 0.01; 39.4% vs 17.9% vs 14%-21.5%; UCSF controls 17.9 P=.03; European Americans 14 P<.0001"
+      },
+      {
+        "statement": "DQ8 and DR53 (associated with sporadic lymphocytic hypophysitis) were NOT increased; DR53 significantly lower than controls and sporadic HP",
+        "verbatim_numbers": "DQ8 9.1% vs 22.4% vs 17.5% vs 87%; DR53 30.3% vs 55.2% vs 48.1% vs 80%; sporadic HP DQ8 87, DR53 80"
+      },
+      {
+        "statement": "DQ0602 not associated with time to diagnosis; trend of higher DQ0602 in women on PD-1/PD-L1 monotherapy vs men",
+        "verbatim_numbers": "Women on PD-1/PD-L1 monotherapy 66.7%; men CTLA-4 36.6%; women CTLA-4 33.33%; men PD-1/PD-L1 monotherapy 23.08%; Fig 4F p = 0.88; expanded p=0.047"
+      },
+      {
+        "statement": "4 additional CPI patients had incidental MRI hypophysitis without symptoms/biochemical change, suggesting subclinical form; 19 excluded due to prior glucocorticoids",
+        "verbatim_numbers": "4 patients... incidental findings; 19 cases... not included because glucocorticoids"
+      },
+      {
+        "statement": "Pre-existing and prior thyroid disease in cohort limited assessment of central hypothyroidism",
+        "verbatim_numbers": "Three patients (6.1%) pre-existing autoimmune thyroid disease; 13 patients (26.5%) known thyroid irAE prior"
+      },
+      {
+        "statement": "Median follow-up time after diagnosis",
+        "verbatim_numbers": "522 days (interquartile range [IQR] 306, 775)"
+      }
+    ],
+    "mechanistic_contribution": "Provides the first HLA association for CPI-hypophysitis in Americans: HLA DQ0602 (DQB1*06:02) is over-represented (39.4% vs 21.5% Caucasian American, P=0.01), a haplotype distinct from the DQ8/DR53 of sporadic lymphocytic hypophysitis, strongly protective against type 1 diabetes, strongly associated with narcolepsy (90%-100% of cataplectic narcolepsy), and in linkage disequilibrium with DR15 (reported in Japanese CPI-hypophysitis cohorts). This supports an HLA-restricted antigen-presentation autoimmune mechanism as an alternative to the direct CTLA-4-binding hypothesis. The paper distinguishes CTLA-4 vs PD-1/PD-L1 mechanistically: CTLA-4 is expressed on pituitary cells and anti-CTLA-4 could directly destroy them via the classical complement pathway and antibody-dependent cell-mediated cytotoxicity (citing Caturegli autopsy series), a fate unlikely with PD-1/PD-L1 monotherapy — implying divergent immune mechanisms. It explicitly proposes corticotroph-selective autoimmune injury analogous to beta-cell-selective injury in CPI-diabetes to explain the universal, non-recovering isolated adrenal insufficiency, and cites the paraneoplastic model (ectopic tumor ACTH expression priming ACTH-directed autoantibodies, Kanie 2021). Uniquely reports a sex-by-CPI-type interaction in timing not previously described, invoking pregnancy/regulatory T cell CTLA-4 biology.",
+    "definitional_or_guideline_stance": "Sets an operational case definition for CPI-hypophysitis: biochemical impairment required — either central adrenal insufficiency without recent glucocorticoid use OR central hypothyroidism; MRI evidence alone without biochemical deficiency was insufficient (excluded). Central hypothyroidism defined biochemically as TSH ≤0.1 mIU/L (normal 0.45-4.12) and/or fT4 ≤7 pmol/L (normal 10-18). Cortisol cutoffs used across sites were 14 to 18 micrograms/deciliter (assay-dependent); cosyntropin used 250 microgram dose. MRI timing windows defined relative to diagnosis: baseline (≥40 days prior), at diagnosis (within 40 days), follow-up (>40 days after). Notes per NCCN guidelines a cosyntropin stimulation test is NOT required to diagnose CPI-hypophysitis. Three HLA types tested a priori: DQ8 (DQB1*03:02), DR53 (DRB4*01:01 or DRB4*01:03), DQ0602 (DQB1*06:02). Alpha .05 (effect modification .10).",
+    "clinical_care_implications": "Heighten suspicion for CPI-hypophysitis based on CPI type and sex: CTLA-4-exposed patients (especially men) develop hypophysitis earlier (~84 days) and are more likely to have thyroid-axis involvement and pituitary MRI enlargement; PD-1/PD-L1 patients present later (~185 days) and frequently lack imaging changes even at diagnosis — so a normal pituitary MRI does not exclude the diagnosis. Central adrenal insufficiency is essentially universal and does NOT recover, so lifelong glucocorticoid replacement is expected and prompt treatment is imperative to prevent fatal adrenal crisis. In contrast the HPT axis CAN recover: mild TSH/fT4 changes often reflect nonthyroidal illness and resolve without treatment, and even central-hypothyroidism-pattern cases can recover — so if levothyroxine is started acutely, a future withdrawal trial should be considered. Thyroid abnormalities suggestive of central hypothyroidism (especially on a CTLA-4 inhibitor) should trigger evaluation for hypophysitis and HPA-axis dysfunction. Cosyntropin testing is not required for diagnosis and may be normal early. HLA DQ0602 typing is proposed as a potential risk-stratification/susceptibility marker. Beware confounding from exogenous glucocorticoids (for other irAEs/cancer) suppressing the HPA axis and from nonthyroidal illness/hypogonadism in sick cancer patients; increased biochemical surveillance and imaging when possible is advised. Awareness must extend beyond endocrinology to oncology, emergency medicine, and hospital medicine."
+  },
+  {
+    "md_file": "/Users/ander/documents/medical/pituitary/ici_hypophysitis/原始PDF/R2_Husebye2022_ESE_guideline.md",
+    "study_type": "Clinical practice guideline (ESE, GRADE-based, European Journal of Endocrinology 2022)",
+    "core_thesis": "This ESE clinical practice guideline provides GRADE-based, evidence-based recommendations for diagnosis, treatment, and follow-up of ICI-induced endocrinopathies (hypophysitis, thyroid disorders, diabetes, adrenal insufficiency, hypoparathyroidism, polyendocrinopathy). It concludes there is no clear evidence for benefit of high-dose glucocorticoids to treat endocrine toxicities, with possible exceptions of severe thyroid eye disease and hypophysitis affecting the visual apparatus. Except for thyroiditis, most endocrine dysfunctions appear permanent regardless of ICI discontinuation, so development of an endocrinopathy does not dictate stopping ICI. Baseline endocrine testing before each treatment cycle and systematic surveillance are emphasized.",
+    "key_findings": [
+      {
+        "statement": "Overall incidence of hypophysitis is up to 17% with a female:male ratio of 1:4, mean age at onset approximately 60 years; mean time to onset differs by drug class between CTLA-4 and PD-1/PD-L1 inhibitors.",
+        "verbatim_numbers": "up to 17%; 1:4; approximately 60 years; 10.5 weeks for CTLA-4 inhibitors and 27 weeks for PD-1/PD-L1 inhibitors"
+      },
+      {
+        "statement": "Of 276 published hypophysitis cases (2003-2019), the large majority were secondary to CTLA-4 blockade, with much smaller fractions from PD-1, PD-L1, or combination therapy, demonstrating the CTLA-4 predominance.",
+        "verbatim_numbers": "276 patients; 70% were secondary to CTLA-4 blockade, 23% to PD-1 blockade, 2% to PD-L1 blockade, and 3.9% to combination therapy"
+      },
+      {
+        "statement": "Hypophysitis risk on ipilimumab is dose-dependent, far lower at low doses than at doses above 3 mg/kg.",
+        "verbatim_numbers": "Between 1.8% and 3.3% developed hypophysitis on low doses of ipilimumab (<3 mg/kg) vs 4.9-17% of patients on doses >3 mg/kg"
+      },
+      {
+        "statement": "Pituitary antibodies (indirect immunofluorescence on human pituitary sections) were found in most anti-PD1 and anti-CTLA-4 treated patients, but the pituitary autoantigen has not been identified.",
+        "verbatim_numbers": "15 out of 17 (88.2%) and 4 out of 5 (80%)"
+      },
+      {
+        "statement": "Anti-CTLA-4 hypophysitis presents with panhypopituitarism: ACTH deficiency most common and frequently accompanied by secondary hypothyroidism and hypogonadism, with MRI abnormalities common; mean time to onset several weeks.",
+        "verbatim_numbers": "ACTH deficiency most common (95%); Secondary hypothyroidism 85%; secondary hypogonadism 75%; MRI abnormalities are seen in 81%; mean time to onset 10.5 ± 4.8 weeks"
+      },
+      {
+        "statement": "Anti-PD-1 hypophysitis differs phenotypically: usually isolated ACTH deficiency, frequent hyponatremia, few MRI abnormalities, and delayed onset (months to over a year).",
+        "verbatim_numbers": "isolated ACTH deficiency (97%); Hyponatremia ... (63%); MRI abnormalities are seen in only 18% of cases; 18% of patients with a hypophysitis who were treated with anti-PD-1/anti-PD-L1"
+      },
+      {
+        "statement": "Central diabetes insipidus / posterior pituitary involvement is rare in ICI hypophysitis of either class.",
+        "verbatim_numbers": "only described in 3%"
+      },
+      {
+        "statement": "Thyroid dysfunction is the most common ICI endocrine AE; hypothyroidism incidence rises across CTLA-4, PD-1/PD-L1, and combination therapy, with typical onset at a median of 8-12 weeks.",
+        "verbatim_numbers": "2.5-3.8% (anti-CTLA4), 3.9-8.5% (anti-PD1/PDL1), and 10.2-16.4% (combination treatment); median time of 8-12 weeks"
+      },
+      {
+        "statement": "Thyrotoxicosis (typically preceding hypothyroidism) has lower incidence than hypothyroidism, rapid onset, and short duration.",
+        "verbatim_numbers": "0.2-5.2% (anti-CTLA4), 0.6-3.7% (anti-PD1/PDL1), and 8.0-11.1% (combination treatment); typically 4-6 weeks post ICI initiation, and lasts approximately 6 weeks"
+      },
+      {
+        "statement": "In ICI neuro-ophthalmologic complications, thyroid eye disease was the fourth most common cause; most TED cases associated with Graves' disease and treated with high-dose glucocorticoids, developing typically 2-4 months after ICI.",
+        "verbatim_numbers": "109 cases; incidence ... 0.46%; Thyroid eye disease ... (12% of the cases); myasthenia gravis (45%), orbital myositis (14%), and optic neuritis (13%); Six out of ten cases ... Graves' disease; 2-4 months; high-dose glucocorticoids were used in nine out of ten patients"
+      },
+      {
+        "statement": "A retrospective analysis found high-dose glucocorticoids did not prevent or reduce ICI-induced thyroid damage, with no difference in maintenance levothyroxine dose between treated and untreated patients.",
+        "verbatim_numbers": "15 patients treated vs 38 patients not treated; 1.5 µg/kg/d, range 0.4-2.3; 1.3 µg/kg/d, range 0.3-2.5"
+      },
+      {
+        "statement": "ICI-induced diabetes mellitus is uncommon but presents acutely, very frequently with DKA, and overwhelmingly after PD-1 blockade rather than CTLA-4.",
+        "verbatim_numbers": "0.9 to 2%; 1:1.2 to 1:9; over 60 years; DKA ... up to 70% of cases; 76% ... anti-PD-1, 8% anti-PD-L1, while only 4% received anti-CTLA-4; incidences were 0.8 and 2.3%"
+      },
+      {
+        "statement": "Primary adrenal insufficiency is rare; a WHO VigiBase survey identified a small number of definitive cases among all ICI adverse events, with 21-hydroxylase autoantibodies and HLA associations documented in some PD-1/PD-L1-treated patients.",
+        "verbatim_numbers": "50 000 ICI-associated adverse events ... since 2008; 451 cases of primary adrenal insufficiency of which 46 were considered definitive"
+      },
+      {
+        "statement": "ICI-induced hypoparathyroidism is very rare (case reports) with severe hypocalcemia and QT prolongation; activating calcium-sensing receptor (CaSR) autoantibodies implicated an autoimmune mechanism, and PD-1 is expressed in parathyroid tumors.",
+        "verbatim_numbers": "six cases; serum calcium ... between 1.25 and 1.62 mmol/L, normal range 2.20-2.55; QT intervals (between 481 and 493 ms); CaSR ... in three cases; PD-1 expression in 30% of 28 parathyroid carcinomas and 49% of 63 parathyroid adenomas; 2 and 15 cycles"
+      },
+      {
+        "statement": "Diagnostic thresholds for primary adrenal insufficiency: low cortisol and elevated ACTH, with a 250 ug synacthen test cortisol cutoff.",
+        "verbatim_numbers": "below 100 nmol/L; ACTH value of more than two times the upper reference limit; 250 µg synacthen test ... rise in total cortisol level to over 485 nmol/L after 60 min"
+      },
+      {
+        "statement": "Polyendocrinopathy clusters, mirroring classic autoimmune endocrine disease, supporting low-threshold screening.",
+        "verbatim_numbers": "15-30% of patients with type 1 DM have another autoimmune disease; two-thirds of cases"
+      },
+      {
+        "statement": "A cohort of pre-existing endocrine autoimmune disease patients showed no increase in severe irAEs or worse survival, supporting R1.1 that controlled endocrinopathy is not a contraindication to ICI.",
+        "verbatim_numbers": "143 metastatic melanoma patients; grades 3-4"
+      }
+    ],
+    "mechanistic_contribution": "The guideline sharply distinguishes CTLA-4 vs PD-1/PD-L1 endocrine phenotypes. CTLA-4 is constitutively expressed on Tregs and competes with CD28 for CD80/CD86 binding; PD-1 binds PD-L1/PD-L2 (PD-L1 expressed on many tissues including tumor). Hypophysitis is predominantly a CTLA-4 phenomenon (70% of 276 cases), dose-dependent for ipilimumab, presents early (mean 10.5 weeks) with panhypopituitarism (ACTH 95%, secondary hypothyroidism 85%, hypogonadism 75%) and frequent MRI enlargement (81%); anti-PD-1 hypophysitis is delayed (months-to-year), typically isolated ACTH deficiency (97%) with hyponatremia (63%) and few MRI changes (18%) - supporting a corticotroph-selective injury pattern in PD-1 disease. Pituitary antibodies by indirect immunofluorescence are found in most patients (88.2% anti-PD1, 80% anti-CTLA-4) but the autoantigen is unidentified. For thyroid, high PD-L1/PD-L2 expression on thyrocytes explains susceptibility to destructive thyroiditis (hypovascular, low scintigraphy uptake, TRAb-negative). For adrenal, 21-hydroxylase autoantibodies and HLA genotypes link ICI adrenalitis to classic autoimmune Addison. For parathyroid, activating CaSR autoantibodies with functional epitope recognition support immune-mediated parathyroid inflammation, and PD-1 expression in parathyroid tumors (30%/49%) is offered as a mechanistic clue. No explicit complement or paraneoplastic-model discussion is presented.",
+    "definitional_or_guideline_stance": "GRADE-based; recommendations worded 'recommend' (strong) or 'suggest' (weak); evidence graded very low (+000) to strong (++++), many recommendations ungraded 'good clinical practice'. Diagnostic cutoffs/criteria stated: primary AI cortisol below 100 nmol/L with ACTH more than two times upper reference limit; 250 ug synacthen requires cortisol rise over 485 nmol/L at 60 min (assay-dependent, LC-MS/MS). Hypothyroidism levothyroxine threshold: fT4 below lower reference limit and TSH > 10 mIU/L (R3.4, ++00); recommend AGAINST routine levothyroxine for TSH 4-10 mIU/L with normal fT4 (R3.5, +000). DI: polyuria defined as urine output more than 50 mL/kg/24 h; serum osmolarity above 295 mOsmol/L with urine/serum osmolality ratio of two excludes DI. Baseline minimum tests (TSH, fT4, cortisol, glucose, electrolytes) repeated every 4-6 weeks before each cycle; comprehensive assessment (ACTH, LH, FSH, estradiol/testosterone, prolactin, HbA1c) when hypophysitis risk increased (ipilimumab alone or with PD-1). Recommend AGAINST high-dose glucocorticoids for hypophysitis (except optic chiasm/compressive symptoms), thyroiditis (except severe thyrotoxicosis/severe TED), ICI-induced DM, primary AI, and hypoparathyroidism. Secondary AI risk defined at prednisolone equivalent 7.5 mg or higher for more than 3 weeks.",
+    "clinical_care_implications": "Screen all patients with baseline minimum tests (morning TSH, fT4, cortisol, glucose, electrolytes) repeated every 4-6 weeks before each cycle; add comprehensive pituitary panel when hypophysitis risk is high (ipilimumab mono or with PD-1). A controlled endocrinopathy is NOT a contraindication to initiating/continuing ICI (R1.1); only severe TED or hypophysitis with optic chiasm/nerve compression warrants MDT discussion about interruption (R1.2). Reserve high-dose glucocorticoids for acutely unwell suspected adrenal crisis (100 mg hydrocortisone IV/IM then 50 mg every 6 h) or compressive hypophysitis - routine high-dose steroids may be associated with reduced survival and do not improve pituitary recovery. Standard replacement: hydrocortisone 15-25 mg split, cortisone acetate 20-30 mg, Plenadren 20 mg once daily, or prednisolone 3-4 mg; avoid dexamethasone for replacement. Exclude/treat adrenal insufficiency before starting levothyroxine (start ~1.0 ug/kg/d; 25-50 ug/d in elderly/cardiac). Do not stop glucocorticoids abruptly without HPA assessment (medication-fasting morning cortisol/ACTH, 250 ug Synacthen). Consider periodic tapering of low-dose levothyroxine to assess thyroid recovery. Monitor thyroid function for at least two years, and after ICI cessation every 6-12 months. Insulin is mandatory for ICI-induced DM (rarely reversible); watch DKA especially with SGLT2 inhibitors. Screen for 21-hydroxylase antibodies and adrenal CT in suspected primary AI. Low-threshold screening for clustered polyendocrinopathy. Emphasize patient education, Sick Day Rules, hydrocortisone injection kits, and steroid emergency cards. Forward-looking: need for registries with long-term follow-up; prospective randomized trials to test whether high-dose glucocorticoids benefit selected subgroups; role of baseline TSH and predictive biomarkers remains undetermined."
+  }
+]
